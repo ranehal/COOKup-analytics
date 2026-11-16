@@ -33,7 +33,7 @@
     "image_url": "",
     "sort_order": 10,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 10
+    "dish_count": 8
   },
   {
     "id": "57259e5d-b51d-4ed4-a0c8-c23d1006374c",
@@ -81,7 +81,7 @@
     "image_url": "",
     "sort_order": 48,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 6
+    "dish_count": 5
   },
   {
     "id": "f941e14e-d5ea-4a6f-835b-d6237d581b8d",
@@ -105,7 +105,7 @@
     "image_url": "",
     "sort_order": 6,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 7
+    "dish_count": 8
   },
   {
     "id": "fc885d76-074b-4daf-939d-ec7bd2589cae",
@@ -141,7 +141,7 @@
     "image_url": "",
     "sort_order": 30,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 20
+    "dish_count": 21
   },
   {
     "id": "2dabae34-e8da-4392-a4fa-3be59756793f",
@@ -452,7 +452,7 @@
     "image_url": "",
     "sort_order": 11,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 18
+    "dish_count": 17
   },
   {
     "id": "4d6c8d65-087d-47dc-94aa-47c10d1ea3a2",
@@ -604,7 +604,7 @@
     "image_url": "",
     "sort_order": 7,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 56
+    "dish_count": 51
   },
   {
     "id": "8f8e2b12-1436-41b7-af95-e5c034240502",
@@ -839,7 +839,7 @@
     "image_url": "",
     "sort_order": 5,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 64
+    "dish_count": 63
   },
   {
     "id": "8dc6e366-8f6c-12d6-190a-ec4e7bf5889a",
@@ -873,7 +873,7 @@
     "image_url": "",
     "sort_order": 2,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 8
+    "dish_count": 2
   },
   {
     "id": "525f9905-f613-4c00-a746-4c63c143555b",
@@ -1002,7 +1002,7 @@
     "image_url": "",
     "sort_order": 26,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 42
+    "dish_count": 17
   },
   {
     "id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
@@ -1014,7 +1014,7 @@
     "image_url": "",
     "sort_order": 9,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 1
+    "dish_count": 30
   },
   {
     "id": "bb38601a-030c-448b-a0a4-68b91f686f67",
@@ -1051,7 +1051,7 @@
     "image_url": "",
     "sort_order": 6,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 84
+    "dish_count": 89
   },
   {
     "id": "6cebc98b-058b-43a7-b147-30c7db364378",
@@ -1099,7 +1099,7 @@
     "image_url": "",
     "sort_order": 7,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 22
+    "dish_count": 33
   },
   {
     "id": "fefc8d5f-9a29-4b4c-8d60-01830a22ac99",
@@ -1172,7 +1172,7 @@
     "image_url": "",
     "sort_order": 72,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 4
+    "dish_count": 11
   },
   {
     "id": "a1ee9471-2917-422c-a280-14baec738d8d",
@@ -1184,7 +1184,7 @@
     "image_url": "",
     "sort_order": 1,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 4
+    "dish_count": 2
   },
   {
     "id": "e4220200-fd11-4fc0-998f-88eff920df3a",
@@ -1209,7 +1209,7 @@
     "image_url": "",
     "sort_order": 4,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 3
+    "dish_count": 18
   },
   {
     "id": "0e5226e2-920b-4f5c-bd2e-13f1c67accf2",
@@ -1259,7 +1259,7 @@
     "image_url": "",
     "sort_order": 3,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 17
+    "dish_count": 14
   },
   {
     "id": "9a45482a-9974-c1b5-2d0d-8d63d0b32e68",
@@ -1281,7 +1281,7 @@
     "image_url": "",
     "sort_order": 5,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 9
+    "dish_count": 7
   },
   {
     "id": "683cab1e-0d41-476b-a196-1a0aac2dc643",
@@ -1457,7 +1457,7 @@
     "image_url": "",
     "sort_order": 0,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 11
+    "dish_count": 10
   },
   {
     "id": "a2102a22-2a15-47c8-b03c-a4f16bb3377c",
@@ -1664,7 +1664,7 @@
     "image_url": "",
     "sort_order": 1,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 28
+    "dish_count": 27
   },
   {
     "id": "dda9ade5-718c-42f2-b500-5e2636b350b3",
@@ -1701,7 +1701,7 @@
     "image_url": "",
     "sort_order": 0,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 9
+    "dish_count": 8
   },
   {
     "id": "15b8cfbb-6dba-4831-b008-9662321a3a36",
@@ -1949,7 +1949,7 @@
     "image_url": "",
     "sort_order": 5,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 2
+    "dish_count": 5
   },
   {
     "id": "8dd4ff69-1b7f-492d-808c-f2de0b429804",
@@ -2054,7 +2054,7 @@
     "image_url": "",
     "sort_order": 6,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 41
+    "dish_count": 38
   },
   {
     "id": "e51c52e0-f959-46f5-89d0-722f4ba84c30",
@@ -2105,7 +2105,7 @@
     "image_url": "",
     "sort_order": 6,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 12
+    "dish_count": 11
   },
   {
     "id": "26ec0abb-6e7b-4291-b39c-623bf29dc29a",
@@ -2303,7 +2303,7 @@
     "image_url": "",
     "sort_order": 1,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 15
+    "dish_count": 17
   },
   {
     "id": "cab659b7-0d42-40a2-a0e8-3ee17aeb6468",
@@ -2337,7 +2337,7 @@
     "image_url": "",
     "sort_order": 60,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 42
+    "dish_count": 41
   },
   {
     "id": "28cc9257-b7a8-89b1-5ab0-57de821b0d77",
@@ -2388,7 +2388,7 @@
     "image_url": "",
     "sort_order": 1,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 26
+    "dish_count": 25
   },
   {
     "id": "355c47a1-c4b7-42b7-9590-e99c00448b3a",
@@ -2429,7 +2429,7 @@
     "image_url": "",
     "sort_order": 49,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 129
+    "dish_count": 128
   },
   {
     "id": "b6614d3b-33b8-4a9d-909c-69137d79c208",
@@ -2443,7 +2443,7 @@
     "image_url": "",
     "sort_order": 67,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 119
+    "dish_count": 118
   },
   {
     "id": "c5be2b57-3ded-44f4-a6c9-b97684bf578a",
@@ -2659,7 +2659,7 @@
     "image_url": "",
     "sort_order": 4,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 11
+    "dish_count": 10
   },
   {
     "id": "f0e1c24a-8933-4bae-b7c9-0cfda683b63f",
@@ -2730,7 +2730,7 @@
     "image_url": "",
     "sort_order": 7,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 7
+    "dish_count": 5
   },
   {
     "id": "f32c3cdc-4953-b687-a3c2-249bdc7f1371",
@@ -2742,7 +2742,7 @@
     "image_url": "",
     "sort_order": 1,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 14
+    "dish_count": 13
   },
   {
     "id": "46183c20-2c46-8e3c-7580-940532695a2e",
@@ -2767,7 +2767,7 @@
     "image_url": "",
     "sort_order": 50,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 63
+    "dish_count": 62
   },
   {
     "id": "a67697bc-f957-48b9-8eb7-63db1617a05d",
@@ -2931,7 +2931,7 @@
     "image_url": "",
     "sort_order": 64,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 74
+    "dish_count": 73
   },
   {
     "id": "b5027f24-d19b-4e1a-a3d3-4c34f84947a9",
@@ -3054,7 +3054,7 @@
     "image_url": "",
     "sort_order": 1,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 55
+    "dish_count": 53
   },
   {
     "id": "d65a72d4-e392-45de-9f2d-64e9117d617a",
@@ -3201,7 +3201,7 @@
     "image_url": "",
     "sort_order": 5,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 67
+    "dish_count": 61
   },
   {
     "id": "b79e6677-d9e5-41fe-b8ba-a82f6e1480ce",
@@ -3317,7 +3317,7 @@
     "image_url": "",
     "sort_order": 4,
     "created_at": "2026-08-22T14:00:08.446712+00:00",
-    "dish_count": 14
+    "dish_count": 13
   },
   {
     "id": "857c7181-d77c-4e24-8d89-0da45fe29c1e",

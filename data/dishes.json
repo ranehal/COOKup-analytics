@@ -84,7 +84,7 @@
     "name": " 1 kg box Hasher Mangsho ",
     "bengali_name": "",
     "slug": "_1_kg_box_hasher_mangsho_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "617147e6-2aca-4aca-b60a-b25b35502fda",
     "cook_name": "Eat with Lovely",
     "cook_image_url": "",
@@ -96,8 +96,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOM8pOGVClky3XQtnjWOOPA%2F5ea44aa2-1911-4508-843b-c7b1c4ba8a5b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "edd458a7-7515-4b61-96da-1c1a6e9120d8",
@@ -436,7 +436,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxG-m779HIU27zTSKdioAEA%2F041eca57-c00b-4d8d-b2f4-84e01627f156&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -656,7 +656,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FblY3XUFFGkeIMlviFCU-aA%2Fa4fe9ce5-0abe-4fb1-8b25-b4d9cef8833f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -1324,7 +1324,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FsUqm_B70fUaEQ6gZH7ggbQ%2Feb11b25c-c735-4c02-8295-c435e77bfeae&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -4170,7 +4170,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F5O3nzoKeWUCBmntrTo_mNw%2F9ce8d43a-7600-4edd-b390-b34a45ed83e2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -4192,7 +4192,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/51425132-2299-4834-9b9c-d031201d7f0b.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -4212,7 +4212,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FPVvqZ1U6PkySMADixMnScg%2Fbfbd938d-d5fb-4854-a560-4f6bf72f3a91&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -4232,7 +4232,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQ08ciEgZMkGZXsD8aAszTw%2Fa4bd3a77-2178-4569-ae92-550e448af825&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -6030,7 +6030,7 @@
     "name": "1 Kg Deshi Duck Bhuna With Rice Flower Roti 15 Pieces",
     "bengali_name": "",
     "slug": "1_kg_deshi_duck_bhuna_with_rice_flower_roti_15_peices",
-    "category_id": "eba02cf5-bb88-4a75-84b6-effdc6efe8b2",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -6042,15 +6042,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGTEcZGfVtUa718nHXYXeEw%2F9c5ad05f-cdcd-4d3b-a673-d77c3f74a6a6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Chaler Ruti & Platter"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "61883bfe-5ab1-4919-80cd-53f4b134772c",
     "name": "1 Kg Deshi Hasher Jhal  Bhuna Curry ",
     "bengali_name": "",
     "slug": "deshi_hasher_jhal_bhuna_curry__",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "c444305a-de3b-4e4d-91aa-edeecc5093a7",
     "cook_name": "Intact Cooking",
     "cook_image_url": "",
@@ -6062,8 +6062,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_juIYbFaGUmAzVP0sTR3LA%2Fa24c2657-a61b-4760-8e06-cdab0e6fba0e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "74816c37-927f-4c12-a217-ba36d5d74897",
@@ -6195,7 +6195,7 @@
     "name": "1 Kg Duck Bhuna",
     "bengali_name": "",
     "slug": "1_kg_duck_bhuna",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "997d5bed-6eb6-40aa-b471-3e5db5adafee",
     "cook_name": " Lipes home cooking.",
     "cook_image_url": "",
@@ -6207,15 +6207,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiVrfnV26Y0mhvpUzUoupIw%2F05bad30d-08fc-4497-814a-19e5b3689ed0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "b69cd839-8010-4f33-b74e-f388d0803b08",
     "name": "1 Kg Duck Bhuna with Naga Chilli And Garlic",
     "bengali_name": "",
     "slug": "_1_kg_duck_bhuna_with_naga_chilli_and_garlic",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "934ba8a6-f7d8-3da4-6cd9-9808af3f4afb",
     "cook_name": "Samroj Sultana",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/c88db0d4-b4ff-481b-9270-a7d528f1709f.jpg",
@@ -6227,15 +6227,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOdicthCAM0-3TvOI0IA7CA%2F6ac34ab3-ca2f-4a77-9ba5-d2921296b206&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "21475ef8-26e8-c446-1dca-0470ea3e3872",
     "name": "1 Kg Duck Meat with Chui Jhal",
     "bengali_name": "",
     "slug": "1_kg_duck_meat_with_chui_jhal",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "934ba8a6-f7d8-3da4-6cd9-9808af3f4afb",
     "cook_name": "Samroj Sultana",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/c88db0d4-b4ff-481b-9270-a7d528f1709f.jpg",
@@ -6247,8 +6247,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F-F5HIegmRsQdygRw6j44cg%2Fd2627ba4-12ca-4c5c-8bfe-c1731e13512d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "b2a39be2-38a7-4af2-b35a-213d84d86717",
@@ -8368,7 +8368,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FDoS0E4t5HkWtHWHkmSbaKg%2F67815131-fa81-47d6-a86f-d95aa1128ac5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -8900,7 +8900,7 @@
     "name": "1 Kg Shahi Beef Rezala",
     "bengali_name": "",
     "slug": "1_kg_shahi_beef_rezala_1",
-    "category_id": "4341c798-bb39-445e-9ce4-7efe6532c3ef",
+    "category_id": "e551f35a-8837-4168-b9a8-4b63214847ed",
     "cook_id": "a7010b90-e886-40a2-93d6-3a118a7edbf0",
     "cook_name": "ঘরের খাবার by Mahenoor",
     "cook_image_url": "",
@@ -8912,8 +8912,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxCubSawyT0SG4I2CQRzKNw%2F903cb7dc-36b6-4661-b579-1c501d2666bf&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Meat & Others Feast"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Beef  Rezala"
   },
   {
     "id": "6ed6915b-3d45-eb15-a4b1-b5273e0a42d2",
@@ -8936,7 +8936,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/9252b35d-23db-4e0b-a1e5-0550e0614d2e.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/a9de8e0a-559d-4694-97f6-74c58c700710.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -9516,7 +9516,7 @@
     "name": "1 Kg Spicy Duck Bhuna",
     "bengali_name": "",
     "slug": "1_kg_spicy_duck_bhuna",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "43f78e88-39e0-5151-0aff-b005a0b424c6",
     "cook_name": "Saima Peari",
     "cook_image_url": "",
@@ -9532,8 +9532,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/33eda91b-ea68-4876-bb1b-4928b775e26f.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/b0b9133b-5c97-4700-a952-8e60d951a968.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "eb61d47d-ed07-4162-97b3-64124a41c68a",
@@ -9572,7 +9572,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrdCY3Tv6oPLeYbLaNv5Qxg%2F33b9585a-929d-4694-931a-5b73df638ae3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -10102,7 +10102,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/6718f7bd-8f38-426a-8786-e63b8a47296a.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/f820e9c7-dc55-4dda-b9e9-4db9d74beb95.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -10665,7 +10665,7 @@
     "name": "1 Litre Dudh Shemai",
     "bengali_name": "",
     "slug": "1_litre_dudh_shemai",
-    "category_id": "786fa69f-b6c4-447a-aa1b-948befc9371a",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "8fc94f7e-f481-4e9e-b69d-e973d8ef11fd",
     "cook_name": "Marjia's Kitchen by Marjia Mahmud",
     "cook_image_url": "",
@@ -10677,15 +10677,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FP1tZQg2OJ0iAGpG1UIuckQ%2Fa9b3d304-7a74-4414-80e0-5445f936566f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Dessert Express"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "e1953c12-c260-7b61-e522-2059e3f7ee06",
     "name": "1 Litre Faluda Drink",
     "bengali_name": "",
     "slug": "1_litre_faluda_drink",
-    "category_id": "b884a4db-cda0-4811-a3c4-45544543b7fa",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "82273577-bd7b-080f-752a-979cfa7f2e1c",
     "cook_name": "Baker Bees By (Tania Akter)",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/bd118083-fe32-4562-87bf-9f810beb5cf7.jpg",
@@ -10697,8 +10697,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEjyV4WDCYXvlIiBZ4_fuBg%2F80df42c6-4c25-410b-b36f-dc691fa6b2b0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Faluda & Ice-Cream"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "abd795d2-de23-cc85-736c-14e92e42fa16",
@@ -11373,7 +11373,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Ffj_-UP_YnkC0lECIYN5_Yg%2F3c1eb961-1654-4e0c-8a31-781980837253&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -12718,7 +12718,7 @@
     "name": "1 Whole Duck Curry",
     "bengali_name": "",
     "slug": "1_whole_duck_curry_29789",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "fdae65a4-5f34-379e-81cd-27ef3c653a7d",
     "cook_name": "Catering by Mashhurul Hoque Apurbo",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/78ad4576-f91b-4da0-ab57-3e0378c9594e.png",
@@ -12733,15 +12733,15 @@
       "https://cookupsapp.s3.amazonaws.com/media/7b9ee337-751a-4e6b-bed9-29e1b81c69b7.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/23047d69-7c7a-4b8e-93ae-1fcdbed5c029.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "869316fe-2eec-4a19-81f0-f97090eab4df",
     "name": "1 Whole Duck Kalia",
     "bengali_name": "",
     "slug": "1_whole_duck_kalia",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "fdae65a4-5f34-379e-81cd-27ef3c653a7d",
     "cook_name": "Catering by Mashhurul Hoque Apurbo",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/78ad4576-f91b-4da0-ab57-3e0378c9594e.png",
@@ -12753,8 +12753,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_haThuwuGUqB8PlwkOq03w%2F57602fae-e688-44c3-9a28-003dffe402c3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "6afcd65b-c9d4-4431-b9da-eeba5b649b05",
@@ -13127,7 +13127,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fk09ao8UGzEanLL_ojjY6ZA%2F03034a9e-d97e-420e-aeef-875aefb9f45e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -13490,7 +13490,7 @@
     "name": "1 kg Hash Bhuna with Free Jhal Chitoi Pitha",
     "bengali_name": "",
     "slug": "1_kg_hash_vuna_with_free_jhal_chitoi_pitha",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "a283a0d1-71f9-2d86-fcfa-bfec0d0d539f",
     "cook_name": "Elachi- The art of cooking- by Zeba Rahman",
     "cook_image_url": "",
@@ -13502,8 +13502,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fk3EGMiLrSU629OvoGdaCOQ%2Fa3a073fc-e01a-40e3-a7d7-21e4d55b12a2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "04d737ba-2cae-41b7-acc1-c7ee300758ab",
@@ -13733,7 +13733,7 @@
     "name": "1 kg Masala Duck Bhuna ",
     "bengali_name": "",
     "slug": "1_kg_masala_duck_bhuna_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "868f5ac9-c8f1-2bce-11b8-7f57bcf4449f",
     "cook_name": "Fahmida Sharmin Tumpa",
     "cook_image_url": "",
@@ -13745,8 +13745,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbFxgUy0-5kaun7tUi5pvYg%2Ff54e8fef-dce8-4781-9ce6-534c7d8fa3bb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "900c2ee4-d15d-d127-b8ba-15cd1a3ba606",
@@ -14403,7 +14403,7 @@
     "name": "1 kg Sheer Khurma",
     "bengali_name": "",
     "slug": "1_kg_sheer_khurma_1",
-    "category_id": "6c34b585-db07-41c7-a51d-3f4064ccf608",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "cc6853ff-a850-3501-4684-593756770084",
     "cook_name": "Saruhi’s by Shurovi",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/fef24588-e5a2-47f8-9af3-c36e8030fa69.PNG",
@@ -14415,8 +14415,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbzoWA_sVekm_XksSsFvbsw%2F6eb97313-9464-434f-b3d6-c14706ae1133&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Global Fusion"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "f9c72e8f-3ead-4233-a1b2-15908879a500",
@@ -14707,7 +14707,7 @@
     "name": "1 litter Special Faluda with Homemade Ice-Cream",
     "bengali_name": "",
     "slug": "1_litter_special_faluda_with_homemade_ice_cream",
-    "category_id": "b884a4db-cda0-4811-a3c4-45544543b7fa",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "82273577-bd7b-080f-752a-979cfa7f2e1c",
     "cook_name": "Baker Bees By (Tania Akter)",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/bd118083-fe32-4562-87bf-9f810beb5cf7.jpg",
@@ -14719,8 +14719,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fw0_7tOjBCPtsU4qrCNNq8w%2F2498fdc2-7919-4b9b-8525-10103a9214ed&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Faluda & Ice-Cream"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "8a03099d-4c16-4932-ad33-10ed46c38ca4",
@@ -14885,7 +14885,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FaNNJ0HYMJ0qnC_puiODB_w%2F8a05d543-88bc-4f93-9f97-6de3911f729b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -15518,7 +15518,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/c7c35f13-0b73-4233-8182-97e2fae792a8.png"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -16155,7 +16155,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/5dbb8414-0910-40e8-82aa-8e05420e6bbd.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/f18a6ba9-00d7-402a-bc49-53cd70dd872e.PNG"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -16177,7 +16177,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/ae12024e-e477-4f9b-b4c6-a8c2746edea5.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -16527,7 +16527,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1pCu2oOknkeZT2SREdXDNA%2F89c57df6-3699-485d-a606-49bf9ef6f313&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -16547,7 +16547,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fcx_Qvr99_USpwfOx0rofcA%2F517cca00-ec7b-4210-a69a-5395514a6546&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -18739,7 +18739,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FhwGWWl3olEqdacK__ME_cw%2F72cf7c8a-6ed3-4b77-b5c8-332e5f0dda7e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23214,7 +23214,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F6BH0CAcAKO1ulp_zwROtzg%2Ff0e4ced1-5c2b-457f-a0a4-c904f4e75af4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23234,7 +23234,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxBEKXPI7NEGiYzE1BylgPQ%2F9d4355d8-3f93-4b69-9d0f-c0b54e23c97c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23254,7 +23254,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrSjaUXyoSkOFkIcdja79UQ%2Fa1445f0e-4f28-4cb6-83e0-a55a10caa933&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23316,7 +23316,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1GyFv7c5UUyXQG7f7wIqkQ%2F344b1b0f-74e2-4475-aa80-c2a8f924426a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -23356,7 +23356,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FgwtESSuGN0W8XF_WdbsDgQ%2F53419d4e-2673-4902-9327-e024fbad3f66&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23580,7 +23580,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fj6-W6xN2p5fNS3EjvOXQ4Q%2Ffae32779-85b4-4077-9a85-7aeb3c900077&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23600,7 +23600,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTDN0hCF6VUqjECrfQsfWVw%2Faca729a3-6f37-41bb-9568-02b0d09c67d5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23700,7 +23700,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FA8MvxG-YnkeiuzrZzpZd3w%2F59079f70-8767-4faf-9ee2-77d68efcf145&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -23740,7 +23740,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FRNDkvi7V4Uiu1--weAPeLQ%2F1b262a37-50d4-4d32-a65b-9641438e9b4b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -23964,7 +23964,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FsqlMVWYt8EGm28cprR7xkg%2F5b6c7e68-41ef-48b5-9c25-807c0d88a0b4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -26445,7 +26445,7 @@
     "name": "10 Pieces Nokshi Pitha ",
     "bengali_name": "",
     "slug": "10_pieces_nokshi_pitha_",
-    "category_id": "786fa69f-b6c4-447a-aa1b-948befc9371a",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "42355764-6b62-e857-f9c3-0787adb34314",
     "cook_name": "Jahanara Islam",
     "cook_image_url": "",
@@ -26462,8 +26462,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/d90bc36f-eff1-4005-9d20-1cd75beac66d.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/9e73167e-15f0-442d-b2c2-f1fbbf300619.jpeg"
     ],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Dessert Express"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "08a797dd-2066-4157-8432-1bae4596447a",
@@ -28374,7 +28374,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Feiskknk8zkiojb4LdHcm1g%2F22524bec-cbbc-447b-a7b2-370cfaee39af&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -29519,7 +29519,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUjXi6X_ZbkSfUu1wwv4ppQ%2F55822c4d-2297-41b0-afe1-8af82174edde&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -30254,7 +30254,7 @@
     "name": "10 পিস মুগপাকন  পিঠা ( খেজুরের গুড়ে ভেজানো)",
     "bengali_name": "",
     "slug": "10_প_স_মুগপ_কন_প_ঠ_খ_জুর_র_গুড়_ভ_জ_ন_",
-    "category_id": "cb27f8fc-7207-4240-bd58-640a8aa967bd",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "da970784-43c0-d87f-118f-21899278c992",
     "cook_name": "Milly Fahmida",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/e07e58bf-99e0-4c7a-8ab7-7c48f3cedb4f.jpg",
@@ -30271,8 +30271,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/85f7d772-0f53-4c4c-940b-7f83bf0942a8.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/e84174ca-d4bf-4c50-9d52-1d1c1e780bf7.jpeg"
     ],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Pitha Festival"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "69e79900-26a0-7f9c-cea8-91cc5f5c6801",
@@ -30680,7 +30680,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FD4CdiyVO0Uyu9EuHAnZDoQ%2Fc7b12bc4-a7ef-44d8-8086-34a22b600872&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -30822,7 +30822,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbcrQorjUt0u5ZlWOkQIwhA%2F90cba802-885c-413c-808d-cd17a2645e68&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -31440,7 +31440,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FaqhhoWRa1UaS8fqMuJzFyw%2F9d8073ce-85ce-40fb-9eb6-00314fd02b42&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -32617,7 +32617,7 @@
     "name": "1200gm Whole Hash Bhuna",
     "bengali_name": "",
     "slug": "1200gm_whole_hash_bhuna",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "3f422763-dbd0-bd2d-866d-47078ed2ef1e",
     "cook_name": "Fateha Rahman",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/996d8a00-3e10-48d5-8777-e27909050e52.jpg",
@@ -32629,8 +32629,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiuPYcVIYLUiA6K4aXuG30Q%2F6e89ef1e-d5b8-421e-83e5-c5e8d7880849&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "674e8270-1dad-4fbc-866a-da7d917f3355",
@@ -34739,7 +34739,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FHcDAnjK91EirsqCGZrdDtw%2F6ed2e86d-8abf-4ed4-a110-d5487aa47fd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -34961,7 +34961,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fduepnmp2i0-6_zyfOox5Fg%2F6e0bc9fa-a186-47ed-8822-c8d92e921ce6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -35429,7 +35429,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FKt8me0cUm0WG24Rvi8uytA%2F1c0770fe-ba50-4445-86f9-3c3c0f146a8b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -35449,7 +35449,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FyBXLG9nP30ifNYJqAwc97g%2F919c9403-aa1c-4190-9433-db0d70b1776d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -36010,7 +36010,7 @@
     "name": "2 Pax Malai Duck Meat and Chita Roti",
     "bengali_name": "",
     "slug": "2_pax_malai_duck_meat_and_chita_roti",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "934ba8a6-f7d8-3da4-6cd9-9808af3f4afb",
     "cook_name": "Samroj Sultana",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/c88db0d4-b4ff-481b-9270-a7d528f1709f.jpg",
@@ -36026,8 +36026,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/030a4701-cf1f-42fb-9458-012dc5555daa.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/2f1523d4-1e5c-4d69-a478-b3de21d7cc18.jpg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "056a91cf-8c9b-2a2f-9629-129be40ac6c3",
@@ -36239,7 +36239,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Ff6p-5knhNEeQlwC5TkYiCQ%2Ffa488122-c5a0-4686-b5d6-bddb2eca2720&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -36359,7 +36359,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_Y2385I0WEWVAbDe4nUcKg%2F10e808f5-091d-4b5e-a17c-125b92dab757&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -36709,7 +36709,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F7I2IsI04GU2Jfa8JkwPneg%2F63e9e4bc-927a-401d-8cf6-a4bf863e3fa7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -36902,7 +36902,7 @@
     "name": "2 Pieces Whole Kobutor Bhuna",
     "bengali_name": "",
     "slug": "2_pieces_whole_kobutor_bhuna",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -36914,8 +36914,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJYtr4t0ut0edIazA1zxRcw%2F215aedaa-106d-4752-baf1-361080d41503&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "2451c176-0673-0e57-f15f-13ec306eb085",
@@ -37204,7 +37204,7 @@
     "name": "2 Pounds Coconut Pudding",
     "bengali_name": "",
     "slug": "2_pounds_coconut_pudding",
-    "category_id": "355707ac-b42e-4b3c-b7ef-a2c7376053fa",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "313ff2d7-85d8-8927-97bc-321120c37017",
     "cook_name": "Lipi Ismail",
     "cook_image_url": "",
@@ -37218,8 +37218,8 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/e8dedde1-fb70-4cc2-b48f-8f583f25ba38.png"
     ],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Refreshing Dessert"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "48c244f0-0cdd-4852-918a-5c5bcd859a16",
@@ -42798,7 +42798,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/70a50a4b-4f06-4db1-8862-ead386f31037.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/add09278-da1f-45f2-8e3a-210400fd4131.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -42921,7 +42921,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_rfbMGDIXEacF5OW2Y5vkw%2F2009df80-e140-4b42-9abe-8ef22b7ab447&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -43101,7 +43101,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fw6I9Ze2Ot0y81RJ8AqVyGQ%2F820b2920-a6b8-4e42-a6c3-6281252337d0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -44411,7 +44411,7 @@
     "name": "300 gm Orange Pudding",
     "bengali_name": "",
     "slug": "300_gm_orange_pudding",
-    "category_id": "b6614d3b-33b8-4a9d-909c-69137d79c208",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "e2e3705c-e567-4445-9928-5c0bdc56a013",
     "cook_name": "Bhalo Khailey Boliyen - ভালো খাইলে বলিয়েন",
     "cook_image_url": "",
@@ -44423,8 +44423,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1UCRiRwuKkOgFJojilnnOQ%2F613a883b-6bab-4ac2-9ca3-3298324416f1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Pudding"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "cb6d2c2d-bf27-488a-a270-cd118a0b0fcb",
@@ -45832,7 +45832,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/ac3e8e46-b339-4e40-857c-1faecb54beb9.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/e7e43a61-d3a8-4298-b763-e516c847d670.PNG"
     ],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -46042,7 +46042,7 @@
     "name": "4 Pieces Buttery Chicken Patties  ",
     "bengali_name": "",
     "slug": "4_pieces_buttery_chicken_patties_",
-    "category_id": "dc80754e-bf8f-4b6f-9de9-49136e2e7c8f",
+    "category_id": "7ba1b3c8-f365-4062-aa15-859bcab9ebbc",
     "cook_id": "e8ac2b84-4853-b3f1-640c-05cb417854a7",
     "cook_name": "Rezwana Kabir",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/f33b5ca9-74b9-4d6a-9509-07903f1f4795.jpg",
@@ -46054,8 +46054,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fd_jsaQhbqEiVXrr7qdOJUQ%2Fc61c725e-b4f0-4be7-8236-58866628c847&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Festive Snacks"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Patties "
   },
   {
     "id": "6d564f28-631d-495b-abd9-a7d878e7b80e",
@@ -46305,7 +46305,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/a1f6ac08-2bc1-4a6b-a3af-95ebda2f09c2.jpeg"
     ],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -46436,7 +46436,7 @@
     "name": "4 Pieces Chicken Patties ",
     "bengali_name": "",
     "slug": "4_pieces_chicken_patties_",
-    "category_id": "dc80754e-bf8f-4b6f-9de9-49136e2e7c8f",
+    "category_id": "7ba1b3c8-f365-4062-aa15-859bcab9ebbc",
     "cook_id": "82273577-bd7b-080f-752a-979cfa7f2e1c",
     "cook_name": "Baker Bees By (Tania Akter)",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/bd118083-fe32-4562-87bf-9f810beb5cf7.jpg",
@@ -46452,8 +46452,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/f53b4e86-6c96-469e-954d-871def16c6b5.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/a7812d79-da0e-400b-abff-890a8a7257a0.jpg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Festive Snacks"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Patties "
   },
   {
     "id": "a64fd268-3ae5-4e13-957e-12069bfdbb13",
@@ -47204,7 +47204,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FlIz0MYy5pUe7vSXTyBRK9Q%2F40f30464-d4db-435e-a233-e01e95c68425&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47224,7 +47224,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FH8D1cOfVbkyalt6oy4cUBw%2Fe4e08767-633d-4e65-8bc5-416743f504a9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47244,7 +47244,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FocdVtDFE7kKwnc_qlCOIaw%2Fde536827-2203-4e2e-a3ab-3228c5515d47&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47264,7 +47264,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSxM_K1N02kWyZwXdkJhQXQ%2F331bd797-5745-4123-a9a9-bc1b8dc4d3da&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47284,7 +47284,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fb5IyUktBDU6QJIKKbtlWlg%2F2f359ad2-9064-4f42-96aa-cf78f2e2c030&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47304,7 +47304,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fn3Y-RDiP1EuLTYrjqi0r8g%2F03f2c2f1-8de1-467b-8668-76d483cf3db1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47324,7 +47324,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FwPHJ5aE17kmnWB4veUZXEA%2F286b5685-ca1d-47e9-883c-0bbe1d81576d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47332,7 +47332,7 @@
     "name": "4 Pieces Egg Kofta Curry",
     "bengali_name": "",
     "slug": "4_pieces_egg_kofta_curry",
-    "category_id": "b531ce3f-c3e8-4e02-bd01-a18497daba0c",
+    "category_id": "68a16167-58a5-4b9a-87ff-e3a049b7530c",
     "cook_id": "2c6198bf-531d-47b9-80e3-b435fc4bdb72",
     "cook_name": "Achari Hat",
     "cook_image_url": "",
@@ -47344,8 +47344,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FPrYgfzXV1U62m3zJEc7LWw%2F0baff649-33fc-4935-af96-976bd256e920&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Affordable Meals"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Egg Curry"
   },
   {
     "id": "ed354f68-593f-7e0a-0cdd-fae57f3ec18b",
@@ -47368,7 +47368,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/8bb05c53-b061-45bb-8a32-9cbf841be460.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/a0ef5c0f-b873-4747-a207-6cc02be28bad.jpeg"
     ],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -47408,7 +47408,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTh1LQVSvIUSyppBncUClmQ%2F542b1c8f-a589-4cee-addb-82d8bce9f61f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -47495,7 +47495,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/f045d112-79bc-44b4-ab31-89db9c85485c.jpeg"
     ],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -48894,7 +48894,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMPP9HG6CR2t4_Uy8dgIjPw%2Fb20fb7c2-bcb8-4371-ba22-5c4263b5495c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -48957,7 +48957,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fdg0zKwnzNUG-WWkgQnQucw%2Ffb992e65-cb38-4eb4-9b2b-8970bf1e8d5f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -49203,7 +49203,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMRLYHlvN6EO9xL5baPXcYw%2Fbe9d5c73-0b29-40a0-9967-0c0998d5e480&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -51312,7 +51312,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/ad325c25-cb05-40a8-b081-fa88bff91ec4.jpeg"
     ],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -51436,7 +51436,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/d709420e-17e4-41b1-85c0-ae652cb28719.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/476a5710-8220-41b8-b3bb-fb551bc41758.jpg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -51921,7 +51921,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FvS3V7xrIa0mMHcEPc3MD7A%2F99f1493f-14a5-43ed-ade1-d2ddfd389542&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -52027,7 +52027,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FVc00lOurGU2Bh75qYlgfVw%2F05fbd81b-7c68-4e8f-9b60-ff04852a10bc&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -52133,7 +52133,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FY1rMk-QG1ES1osPgKS9kEA%2F52ea15df-2ca5-40d7-8e01-c0804661549a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -52339,7 +52339,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQG4_bbnZaUS5qPcioa9c1g%2F7ea44aec-de2f-409d-959a-595922de39c8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -52381,7 +52381,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/2924211f-cd13-4263-9353-9addfe5dad69.jpeg"
     ],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -52912,7 +52912,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOeB1_PMfbkuLJ34gkMYdJg%2F865ddce0-1652-4450-a7fd-700d3996c36b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -52932,7 +52932,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FO08tZp3kW060bk00GRKSQA%2F9a45385f-83d4-45ca-b57e-819b5c48e9e0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -52972,7 +52972,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FaSlVpRnESU6OqsattozBag%2F9aef332e-4739-4d66-a3bd-5ee714b63933&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -52994,7 +52994,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/bb8c61ca-541e-44aa-80ae-83e08f06a52e.jpeg"
     ],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53203,7 +53203,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fu6sKLG218UW8NzEtBT3hTg%2F8bf8f160-68b7-4be0-ada3-934c157a5a0e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53226,7 +53226,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/ad1bfb90-abd4-4c0b-a34b-3f33e5a67521.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/91e77c74-0029-46d1-97ff-2902f94df8bb.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -53270,7 +53270,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F7QeavyfCuEqtajl6lqfFEA%2F25294cfa-d27b-4139-99ac-23aea215ae28&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53290,7 +53290,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FwQ-x87liO0OmQzuBoafqrw%2F56f5c06b-9883-4477-8a06-d2d7986e8ae2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53310,7 +53310,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzYKi_Y65DEWnvn56UtJY6Q%2F7c4d37c3-e0a3-4023-80a5-9e3864d77e6b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53330,7 +53330,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEdD09gKeikysOMYyHDWNAg%2F7ecb70bd-a0bf-47f0-b70f-f3e211a503a8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53350,7 +53350,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fmeq2NjgnsEmb1DGBw-vS_A%2F7f8d21b0-0e5b-4b05-a19d-db426e1e133b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53370,7 +53370,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNSw_WYxA10uwnWyYFEW6rw%2F5af4c96f-e288-46b2-b4eb-49aa06ba0578&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -53734,7 +53734,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FWxdEcPyx3EiV-QJJe1HomA%2Facf7be05-2cd3-4f52-9b12-ed34356d07d7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -54862,7 +54862,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FXnA_gbWaUEGXEwyn0-_ysA%2F3d43ad41-2745-425c-a6ac-da62341712b6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -55375,7 +55375,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FPubFBCn950uCSsjcFnD2Rg%2F9a685c52-af17-4e75-ab4a-f254709176a3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -55395,7 +55395,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FHT2F2sTVDkC240qPSp_PgQ%2F5e621bce-31bb-4302-a66d-3232bc2df911&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -55515,7 +55515,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcEWNvWopBE-A-nrXX_0wPA%2Fab2b433b-879c-450d-b42a-77bf07e0fed9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -56183,7 +56183,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FvXVg6i0sSmqatDraxETDxA%2Fea3bcc94-5c28-4e6b-8283-841231c39029&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -57467,7 +57467,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_V3nMk6ATU2TMeQ3UZjXjQ%2F0366afcb-c50b-4fa1-a432-38dd48d5d622&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -60383,7 +60383,7 @@
     "name": "500 gm Deshi Duck Bhuna",
     "bengali_name": "",
     "slug": "500_gm_deshi_duck_bhuna",
-    "category_id": "4341c798-bb39-445e-9ce4-7efe6532c3ef",
+    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -60395,8 +60395,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0DOIb0D-dker_Ea1P-pktg%2Fa89011b1-c3c0-4f83-8cc9-abf6858779b3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Meat & Others Feast"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
     "id": "6ca2eae3-ea77-4b3f-abcb-78a73a873e2a",
@@ -60706,7 +60706,7 @@
     "name": "500 gm Dudh Laccha Semai ",
     "bengali_name": "",
     "slug": "500_gm_dudh_laccha_semai_",
-    "category_id": "0103d9c9-933a-4186-b678-b91a0c5b621d",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "7f83c336-553c-b954-e96d-0a3ef959a43a",
     "cook_name": "Anjela Alam",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/a4acb456-3276-47b1-8a62-aae01dd08237.jpg",
@@ -60718,8 +60718,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FuH8lvzNSFECq7bp7CHWhTw%2F6e22996e-378a-4925-a2f6-0c8ec33b3ab2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Shemai & Shahi Tukra"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "20007b41-495a-4110-8bcd-9c2626894c20",
@@ -60840,7 +60840,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FnV7HJHRwWkWDOyzKyBKH_g%2F10eea22f-ac7c-490a-9b23-3b9c95acd7d9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -60868,7 +60868,7 @@
     "name": "500 gm Falooda",
     "bengali_name": "",
     "slug": "500_gm_falooda_",
-    "category_id": "b884a4db-cda0-4811-a3c4-45544543b7fa",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -60880,8 +60880,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjF9jajZx9UetbGfgVjJrCg%2Fbfb3f0f6-bad2-47e2-b8e2-2e7e3288b8e6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Faluda & Ice-Cream"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "d1a522e1-7ad8-43a6-8187-323be7e4eb6e",
@@ -62818,7 +62818,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Ftyigu1qNV0m_-_Z90t1k9g%2F37425f49-bc3b-42bb-bd16-75245b01d2df&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -66999,7 +66999,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiWdG27E9TUebUoVy9LBodA%2Fec65b020-a03f-4d57-95c4-79471d6826b7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -67159,7 +67159,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxGl8ITi5ME6bcBQxACE32w%2Ffc712831-dcd3-4e1f-a35f-24a2e4387c11&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -68587,7 +68587,7 @@
     "name": "500gm Duck Meat with 8 Pieces Rice Bread",
     "bengali_name": "",
     "slug": "500gm_duck_meat_with_8_pieces_rice_bread",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "e2e3705c-e567-4445-9928-5c0bdc56a013",
     "cook_name": "Bhalo Khailey Boliyen - ভালো খাইলে বলিয়েন",
     "cook_image_url": "",
@@ -68599,8 +68599,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fu7KeGgUs406u0lZRTPGHAw%2Fe4852c18-78b8-45c8-9b38-e22ba3c865af&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "339c0aba-189a-4daa-a80d-0ad51d7c55a7",
@@ -69312,7 +69312,7 @@
     "name": "500gm Plain Ghee Polau for 1",
     "bengali_name": "",
     "slug": "500gm_plain_ghee_polau_for_1",
-    "category_id": "9f666227-df67-465a-8d11-6ed689664a2c",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -69324,8 +69324,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOJyjfW_XP0qNkoJdkJkEoQ%2F2f0f8afe-ed34-401d-9757-03b4069337c8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Solo Meals"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "8459aee0-ad4c-48f9-8ffb-0638d85cc8d2",
@@ -69452,7 +69452,7 @@
     "name": "500gm Semai Jorda",
     "bengali_name": "",
     "slug": "500gm_semai_jorda",
-    "category_id": "786fa69f-b6c4-447a-aa1b-948befc9371a",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "4afa07bc-ed15-447e-927c-f57ae09b9774",
     "cook_name": "দেশী ডাইন by Nawma Ahmed",
     "cook_image_url": "",
@@ -69464,8 +69464,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FULq8OHRVxUi4xyEo5b1Q1w%2Fd439dfa9-b053-4cf5-a4a6-06ec783a07db&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Dessert Express"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "7e906b04-9068-4a31-989a-fff36a879d0f",
@@ -70339,7 +70339,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fa5Ih3mFWjUO6G_iGJWFIQg%2Fa52f8674-22d2-4189-8360-d56811bdc6d7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -70379,7 +70379,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FLQbHiEL-jU-NGalw5Jwukw%2F30ecbd91-f3f9-4560-a4ed-eac779c88c8d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -70667,7 +70667,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjJZNZiF5MEqTuMqSOdTYCw%2F7ecc7efc-aef0-4680-a08c-6cd3d69ef29f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -71693,7 +71693,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F-0x5c280wkylvEhQH4qW7A%2F3256f259-a136-4750-82c3-6e799e54d7ce&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -71713,7 +71713,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fmh6940VTKEe6r_4xyF-cCw%2F3a5ba6bf-38bc-4b86-b5d9-ed0c9af0da18&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -71733,7 +71733,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fo2DNwcVNrEWx_TDXXCzDew%2F1901016f-3591-4f02-986a-fe5f2effb466&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -71773,7 +71773,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FXlficDqyIEiNZB8EYN8pMA%2Fc5db4d37-7c53-4eed-954b-b10b00069bb1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -71797,7 +71797,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/c732e3b9-6cf8-414d-bf7b-bcb8e2d67151.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/69b3276a-bf03-4fe7-9deb-01f6577cfa7b.jpeg"
     ],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72000,7 +72000,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F-2onMj2qy0aiZxVUuQCyhg%2F7acd3d70-f45e-44fa-9391-a1962ff0b2af&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72020,7 +72020,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FmRoXevs-pE2_z_Nzv3GBmQ%2F2fb08328-83e7-49e7-b9ae-fff1517b03e2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72040,7 +72040,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FChgI9W20TYWiXxGMQjMPOA%2Fa0d7e2f2-b08c-44ca-a823-7ac33375b0ab&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72085,7 +72085,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FhIPUJBRrdE2vd-AUtfMFNg%2F91899a53-9cda-45fc-a22a-8ec254718d37&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72105,7 +72105,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F8PfO9XU44Uatc2AIq_eP8w%2Fcbdcc047-c12a-439b-b443-8c8073b566ed&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72125,7 +72125,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNQBg219ny0yd6N3VfZ0GSg%2F97a1abae-9e37-40af-9ca1-c1f4353e50db&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72145,7 +72145,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYCENkuNuekWnyCI1YmuoJw%2F93fb4010-72f3-47a5-b805-2251fe5548a9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72165,7 +72165,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FtaWJX8vkGkSZi-bA_GVDLg%2F6e1daa07-4f67-40ff-b328-91a217ff51a3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72205,7 +72205,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUWKXkHDpVkiexaDWI7NVKg%2F62d2f33c-ec6d-4012-9d81-de5b4646fcee&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -72305,7 +72305,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNsA6cR5PPEq9bFK-mf9Q9Q%2Fdd9e393e-1e5c-4230-9f7d-5b318db370aa&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -73212,7 +73212,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FDTtjx7NGdUKaphxOK6G6ag%2F2afba369-d3bb-400c-bed5-947c3c2d0181&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -73252,7 +73252,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FG9CL09LAHUKM11yEjUEB5Q%2F827a2e88-62ff-4a35-9e58-bb9f431cbd08&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -73272,7 +73272,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FC-lv2KaJLkWBwsrCIAPsXA%2Fb8abf5df-d630-4ebe-9b65-101c99863699&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -73374,7 +73374,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FL2HKB4le7zKyAEGWDOvhmg%2F47fe17ab-f3ff-4b5e-989e-ca31102f07d4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -73434,7 +73434,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F9I-Pb_56VkS8qcR3-EFsJQ%2Fbfae0e29-da67-49a2-b6b2-dac85f075102&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -74130,7 +74130,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fs9qphlhuNUORLU1vNYpgvA%2Fed908d31-8721-41a9-8943-8f98b17a686d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -74845,7 +74845,7 @@
     "name": "600 gm Nolen Gurer Payesh ",
     "bengali_name": "",
     "slug": "600_gm_nolen_gurer_payesh_",
-    "category_id": "786fa69f-b6c4-447a-aa1b-948befc9371a",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "a283a0d1-71f9-2d86-fcfa-bfec0d0d539f",
     "cook_name": "Elachi- The art of cooking- by Zeba Rahman",
     "cook_image_url": "",
@@ -74857,8 +74857,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1fK2O-g52kWK3oq5_YhQ6A%2F534ac601-6f83-4f68-a8d4-428e8ea7bf2d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Dessert Express"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "8377a011-b838-4e99-8832-e40b3a81f242",
@@ -75065,7 +75065,7 @@
     "name": "600 gm Shorshe Tele Mutton Tehari ",
     "bengali_name": "",
     "slug": "600_gm_shorshe_tele_mutton_tehari_",
-    "category_id": "41588609-4fb0-4230-a568-b7c90ba72836",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -75077,8 +75077,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FeeEFGDYlSkufdYT8YLLYng%2Ff7bd21e6-a4bf-4dc2-8678-b57829d2f19d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Tehari"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "473a1ea1-53b5-4c90-8d3e-0ad43218fc92",
@@ -77666,7 +77666,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fct6X3ZsEcki8v3ZWI1s5nA%2Fda2e5c99-af5b-47f2-b2c6-c229ef372037&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Express"
   },
   {
@@ -78119,7 +78119,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FlxovKKN7fkWd3upN1J5fOg%2F267d1361-55f9-4e95-846a-735c5409e348&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -78139,7 +78139,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FtuUGs34Thki_qwLx3-Helg%2F102aed09-b676-4bca-8ff7-c3ec49096649&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -78159,7 +78159,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FVvFFz0FPDU2J64d39VZiQg%2F991c59fc-25c7-46be-bffb-9fcdb1646e08&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -78283,7 +78283,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/fa162810-2c52-42e2-b58a-e226fedea81f.jpeg"
     ],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -78792,7 +78792,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSSvdnhxBZUO-3m67n3hgbw%2F5b76e107-9ef1-441f-845d-e0bb0cb9f9bd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -78832,7 +78832,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FvUMnJD_QK0CmVd3BzODOlg%2F54073c0e-ed43-4053-a6bc-420b0a8fcc11&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -79075,7 +79075,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FwS_EzSF_AEG2DWkfTr09hg%2Fd3d796fe-d4d4-43aa-9bc7-36e84fc04797&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -79795,7 +79795,7 @@
     "name": "800 gm Whole Duck Bhuna with Aloo",
     "bengali_name": "",
     "slug": "800_gm_whole_duck_bhuna_with_aloo",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "a59aece9-0f1e-4386-f95a-14d5d4726b25",
     "cook_name": "Nazma Sultana",
     "cook_image_url": "",
@@ -79807,8 +79807,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FAk5_nZR0OEecdLQweCYuhw%2F73a87c56-9cc8-4e8d-a01f-1dacc8dc0730&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "deb3800f-b0a7-411a-aeed-ff16dcc3c11e",
@@ -80852,7 +80852,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F4_qvQkiMxEivUt8smGVY9w%2F126b0a7b-ecb1-4c01-a0a2-98f56e011d71&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -80972,7 +80972,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FdI1iTRGt8Uq1PRpvc9wirg%2F2c10b943-d062-4144-9546-ed634d319c55&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -80992,7 +80992,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrdF68hFEVkWds-AVzxiEWg%2Fce31bc1c-6f86-48bf-b7fb-d7b651843dd0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -81012,7 +81012,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FDHXJ3vJSmEKSdAIXq1G6HA%2Fac29fcaf-5a8c-4c70-8e7e-52160a4ff6ca&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -81981,7 +81981,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzbP1mLCF3EWsGzqCl1Jtaw%2F21215c21-a8b5-4a1b-8958-a4908173d5fe&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -82201,7 +82201,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_X7pJok8f0O348CtKEdJQA%2Ff022f521-67fe-4e42-b8e6-52cae236d8a0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Express"
   },
   {
@@ -82429,7 +82429,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fc3dL8OeHBUGqjDR1fs_QGw%2F248125b7-359b-4b8c-8afd-dc17682a6217&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -82994,7 +82994,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FwDnoxfVbDUm9HMQb9piPvQ%2F4f6485b3-dee5-4825-af64-326753e357d9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -83034,7 +83034,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FG5MiNcXkYEOwHB18QEkcaw%2Fb778cd53-43c9-4429-9881-250be44a3e37&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -83591,7 +83591,7 @@
     "name": "Beef Tehari for 2",
     "bengali_name": "",
     "slug": "tehari",
-    "category_id": "41588609-4fb0-4230-a568-b7c90ba72836",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "b827eea5-b943-475c-b968-74fbf498111c",
     "cook_name": "ILHAM's Kitchen ",
     "cook_image_url": "",
@@ -83603,8 +83603,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Feg983bYPM0W6BkEUKWbVWA%2F56acef64-2dea-4a58-8e0e-5613a751db11&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Tehari"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "496d455c-6a27-471a-b81e-d12d709eb72c",
@@ -83651,7 +83651,7 @@
     "name": "Beef Tehari for 3",
     "bengali_name": "",
     "slug": "_beef_tehari_for_3",
-    "category_id": "41588609-4fb0-4230-a568-b7c90ba72836",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "9036968a-7bd9-48f9-b5c5-9df305c00ed3",
     "cook_name": "Fatema kader",
     "cook_image_url": "",
@@ -83663,8 +83663,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEMW8toy1AU2fwoYPIHE39Q%2F424a55c9-31f8-4d4a-a468-aca144bc8703&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Tehari"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "b10197a2-d62f-4c17-86e1-9d6c1f5b1777",
@@ -83811,7 +83811,7 @@
     "name": "Beef Tehari for 5",
     "bengali_name": "",
     "slug": "beef_tehari_for_5_1",
-    "category_id": "41588609-4fb0-4230-a568-b7c90ba72836",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "a7010b90-e886-40a2-93d6-3a118a7edbf0",
     "cook_name": "ঘরের খাবার by Mahenoor",
     "cook_image_url": "",
@@ -83823,8 +83823,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrG0RQmkztEegzY7KT59W0A%2F191ed625-0155-44ba-9fb7-0558e4c93d62&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Tehari"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "40952e32-56c9-496b-b545-3ddc4f634f5a",
@@ -84568,7 +84568,7 @@
     "name": "Bhuna Khichuri Platter for 2",
     "bengali_name": "",
     "slug": "bhuna_khichuri_platter_for_2",
-    "category_id": "f32c3cdc-4953-b687-a3c2-249bdc7f1371",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "14f8051e-fbb1-4466-11ba-6975180b78d0",
     "cook_name": "Xinia Xaman",
     "cook_image_url": "",
@@ -84580,8 +84580,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIt606yuHSqPqunelrizLEg%2F8c8d822f-664c-4904-af7a-5f805c9ea5ad&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Regular"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "ed157328-f010-4212-b6f9-060dcd59cd5b",
@@ -84688,7 +84688,7 @@
     "name": "Bhuna Khichuri with Chicken Bhuna and Achar For 1 ",
     "bengali_name": "",
     "slug": "bhuna_khichuri_with_chicken_bhuna_and_achar_for_1_",
-    "category_id": "9f666227-df67-465a-8d11-6ed689664a2c",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "75a86b88-04d1-5d79-c3e8-23b6b0945f23",
     "cook_name": "Roxana Mannan",
     "cook_image_url": "",
@@ -84700,8 +84700,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQaTS6qJlpnVVz8BabMLTCA%2Ffb2f05a0-2e6e-4f95-86ba-d2dcc9bf8a27&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Solo Meals"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "acbcd3cc-5952-67e7-e59b-9f1a3571ef08",
@@ -84720,7 +84720,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzNO8rFJZ52flm58aNXHvCA%2F1c5f7466-4ae4-4416-9fd1-5d32e9acc2fb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -85182,7 +85182,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYh-5fPFwBkSAoPtI-0vrww%2F162c87fd-06dc-4810-8261-57aea072e400&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -87178,7 +87178,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FlS1mK2MVZk6iuDddhC-iPw%2Fe4698a29-5301-4774-aaf2-a083c9a65369&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -89342,7 +89342,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0eGGmfo_ykSb7EjWQYGezA%2F7c5dd54f-4fca-4f53-ac52-a6b8ac1bd7ff&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -91281,7 +91281,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/d189478e-0a82-4c01-827e-d00d8c342a29.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/16067cbd-01d3-4816-a228-d3e7e29c8239.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Love-Filled Snacks"
   },
   {
@@ -92434,7 +92434,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FazU6cQfDzkiTTvkDH1UZRQ%2Fed26a147-769f-47b0-8d26-08244407563e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -93105,7 +93105,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYQncG-NPfkqvNyzK_lVzVA%2F252744a1-33c2-4553-be3b-03ad7f492e9a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -93185,7 +93185,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJq7jEKMZ30yKtAdVW2KTAA%2F24747f33-d1e9-4c5e-8afe-777298356873&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -93293,7 +93293,7 @@
     "name": "Duck Bhuna",
     "bengali_name": "",
     "slug": "duck_bhuna_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "c444305a-de3b-4e4d-91aa-edeecc5093a7",
     "cook_name": "Intact Cooking",
     "cook_image_url": "",
@@ -93305,15 +93305,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F8ieKZm5zgEWJydWziwP1kw%2F1089f310-8c82-4454-bde4-c729760df1a9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "944eb2c4-a0d3-15d4-0f2b-34507f6381e5",
     "name": "Duck Bhuna with coconuts milk and malai and Chita Ruti Combo",
     "bengali_name": "",
     "slug": "duck_bhuna_with_coconuts_milk_and_malai_and_chita_ruti_combo",
-    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "934ba8a6-f7d8-3da4-6cd9-9808af3f4afb",
     "cook_name": "Samroj Sultana",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/c88db0d4-b4ff-481b-9270-a7d528f1709f.jpg",
@@ -93325,15 +93325,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxLJOlNOg1BUPKzRQf2OB5Q%2F2b0a8a29-9f90-4e43-9154-7b9ca41dc730&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Pithas Dala & Combo"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "cee23260-885a-4afc-ba00-67ebf3476612",
     "name": "Duck Curry 1.5 Kg",
     "bengali_name": "",
     "slug": "duck_curry_1_5_kg",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "c444305a-de3b-4e4d-91aa-edeecc5093a7",
     "cook_name": "Intact Cooking",
     "cook_image_url": "",
@@ -93345,8 +93345,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYDLizlqI_Eq6AGfr80dmEg%2Fc9af6a80-4e39-441d-9de0-41d44411a8c5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "e1a9470b-dcf5-4227-91d1-81111466f94a",
@@ -93473,7 +93473,7 @@
     "name": "Egg & Booter Daal Curry For 4",
     "bengali_name": "",
     "slug": "egg_booter_daal_curry_for_4",
-    "category_id": "87e5031b-e87f-4b77-9a72-32eaa613718b",
+    "category_id": "68a16167-58a5-4b9a-87ff-e3a049b7530c",
     "cook_id": "69ace868-1f76-4421-a501-d26395b4541d",
     "cook_name": " Tania's kitchen ",
     "cook_image_url": "",
@@ -93485,8 +93485,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMCGN28CIwEqCiRJLY6RDBA%2Fc313e2a3-0131-4bf6-b77d-a3a32c0282f5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Dal"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Egg Curry"
   },
   {
     "id": "ce261f34-d6bd-46f6-b3a0-9b69d80cd4ac",
@@ -93505,7 +93505,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNB8mzr3W9kazoJtp2AzUrA%2F34607e30-6184-4173-bcb8-a9e4902634e5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -93525,7 +93525,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTFaYCo-y0Uy9xOvSyFv4GQ%2F38f9c615-b0aa-4e71-b798-cb96a68866db&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -93545,7 +93545,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F8I3FeVHfR0SHE_iDkYT5wQ%2F9bb2b18f-d9f5-4095-ac8a-e3e6d7e89ebd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -93605,7 +93605,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJAVuVDw9ik2S6_3fL7I2hA%2F01d16762-fcb5-40ae-8872-db877d594fe9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -93613,7 +93613,7 @@
     "name": "Egg Korma with Aam Shotto (2 Pieces)",
     "bengali_name": "",
     "slug": "egg_korma_with_aam_shotto_2_pieces_",
-    "category_id": "dcfd07f3-fe3c-4a01-8d3d-806fe5b17164",
+    "category_id": "68a16167-58a5-4b9a-87ff-e3a049b7530c",
     "cook_id": "9ed3f273-9536-191b-4a4d-487ab283f5d2",
     "cook_name": "Shareen Lutfa Nawaz",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/e1817222-de62-4a2d-aaf4-57cc708f4151.jpg",
@@ -93625,8 +93625,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQNWwreSDFk684bm6F8O8LA%2F0cac3fd6-161b-4471-a452-823fa4fda766&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Varieties Mangoes"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Egg Curry"
   },
   {
     "id": "cafa0d92-c599-4e1d-b338-24c05bedaaaa",
@@ -93745,7 +93745,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FLlbsXYU-xUyQgT85Uo2JaQ%2F0c568218-56d5-427b-8728-957cda1ef230&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -93825,7 +93825,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F4U62UrJut0yrj0b8CtFIuw%2Ff833011e-d724-46f7-8da2-09faf453efbb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -94641,7 +94641,7 @@
     "name": "Fruit Cake 650 gm",
     "bengali_name": "",
     "slug": "fruit_cake_650_gm",
-    "category_id": "52e2a931-38e6-4b63-b0a7-a98f631bed34",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -94653,8 +94653,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFI2ZWIXcu0K8dU_co1T3wg%2F012412b7-1f36-4428-9822-ca4813a914d9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Pound Cakes"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "a3c6ec5d-3bbb-42ff-ae70-c7cff6321804",
@@ -95084,7 +95084,7 @@
     "name": "Gravy Duck",
     "bengali_name": "",
     "slug": "gravy_duck",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "c444305a-de3b-4e4d-91aa-edeecc5093a7",
     "cook_name": "Intact Cooking",
     "cook_image_url": "",
@@ -95096,8 +95096,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGvxkJTKtY06GOVs2G5AZJg%2Fd94aa556-6db3-46b3-b40e-d581e964a0dc&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "d89b7609-f7d6-4bad-82ac-f1a437113c3d",
@@ -95800,7 +95800,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/ad3f269d-ecd2-4727-b9fc-faf5a607cba0.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/f3898e06-9c44-4adf-9bfc-1da318dcc646.jpeg"
     ],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -96127,7 +96127,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fx-Ki1osHd0azDaAu8edc5Q%2F4e50c7e6-a823-4a48-bd6c-5fd90cf05df8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -98377,7 +98377,7 @@
     "name": "Kung Pao - 3 Pax  Sweet & Sour Prawn",
     "bengali_name": "",
     "slug": "kung_pao_3_pax_sweet_sour_prawn",
-    "category_id": "c3552c1d-1bdd-4115-9463-1494d4c8da29",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -98389,15 +98389,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0C0W7N0UGEmnuVN41jxA3g%2F1f3aab3a-075b-43b0-a7bd-6b08f4d4e963&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Chinese"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express"
   },
   {
     "id": "93e0ae2a-fab8-4cb8-acdd-b4e5059dc1c6",
     "name": "Kung Pao - 3 Pax  Thai Fried Rice (with Vegetable & Egg)",
     "bengali_name": "",
     "slug": "kung_pao_3_pax_thai_fried_rice_with_vegetable_egg_",
-    "category_id": "c3552c1d-1bdd-4115-9463-1494d4c8da29",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -98409,8 +98409,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FKq7gk7j6uEys3bTlBZ3Bxg%2F6dd162ec-49c8-49bd-964f-90934d6487d3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Chinese"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express"
   },
   {
     "id": "860313fa-d0d9-4bbf-b4bb-205fd15aebb9",
@@ -98449,7 +98449,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FmYhKMmolIUGi_XPw8VbIwg%2F96214f6f-a896-4571-8d46-9064b482e2f9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Express"
   },
   {
@@ -98577,7 +98577,7 @@
     "name": "Kung Pao - 3 Pax Prawn In Oyster Sauce",
     "bengali_name": "",
     "slug": "kung_pao_3_pax_prawn_in_oyster_sauce",
-    "category_id": "c3552c1d-1bdd-4115-9463-1494d4c8da29",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -98589,8 +98589,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0XK1OsM1a0KSiiewj2mxPg%2F2ef20323-5038-4b26-af1f-f10e02b6eb3d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Chinese"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express"
   },
   {
     "id": "2e55822d-3c07-4d66-a540-18f59bcdb44e",
@@ -98897,7 +98897,7 @@
     "name": "Kung Pao - Thai Beef Green Chili With Oriental Fried Rice & Chinese Vegetables For 1",
     "bengali_name": "",
     "slug": "kung_pao_thai_beef_green_chili_with_oriental_fried_rice_for_1",
-    "category_id": "c3552c1d-1bdd-4115-9463-1494d4c8da29",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -98909,15 +98909,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F95gU_kUcZkC7XCEWbmfD_A%2F14355b75-ec6a-4874-9fbf-860cd73319cf&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Chinese"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express"
   },
   {
     "id": "00c01cd1-0ea5-4863-996c-e62c3a0a4940",
     "name": "Kung Pao - Thai Cashew Nut Chicken Gravy with Oriental Fried & Vegetables  Rice For 1",
     "bengali_name": "",
     "slug": "kung_pao_thai_cashew_nut_chicken_gravy_with_oriental_fried_rice_for_1",
-    "category_id": "c3552c1d-1bdd-4115-9463-1494d4c8da29",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -98929,8 +98929,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0RzAAKUOY0iZbOYsOgpJQA%2F3bdc8f01-d2a3-4c79-9107-4b899e711d51&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Chinese"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express"
   },
   {
     "id": "338efa32-6ce2-437d-ac1a-ab9c2ede5221",
@@ -101658,7 +101658,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FvGfrNuPWPEW3jOpT0dhqEA%2Fb670eb6e-7f99-42ab-84f3-4dee1d74b638&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -102485,7 +102485,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjYI4sc-e1E-6m_oQew5LTA%2F0ab2d50a-1dcc-4e81-889f-32bf738f28b2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -102758,7 +102758,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FI71fBAL25XJJy1nelDJYSA%2F4bf622f2-344f-4ac8-9f6c-dc428ead876b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -104768,7 +104768,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FfCEQ-nttOkeLFcMwL0cNng%2F412d8441-61c6-4019-ab61-bd3df36d965e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -104948,7 +104948,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcuV3Sw4NUUeIKoBh-dSMsg%2F125e8632-a695-4fb3-ae68-2878d50ff130&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -104968,7 +104968,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMfWQYQTLrUuU_cFOuWQ5yg%2Fa75edac0-ae69-4062-b010-58d57889ac18&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -107374,7 +107374,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fmi0UkIdu5EiOOIPOupHLtQ%2Fb6685b10-efcd-4ee9-85c5-6c3ef3958065&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -107636,7 +107636,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/d5f7aed3-f2b4-4759-beac-e96a21471ab3.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -108663,7 +108663,7 @@
     "name": "Sorisha Teler Beef Tehari for 4",
     "bengali_name": "",
     "slug": "sorisha_teler_beef_tehari_for_4",
-    "category_id": "41588609-4fb0-4230-a568-b7c90ba72836",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "9ed3f273-9536-191b-4a4d-487ab283f5d2",
     "cook_name": "Shareen Lutfa Nawaz",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/e1817222-de62-4a2d-aaf4-57cc708f4151.jpg",
@@ -108675,8 +108675,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F2sR6jmGZ2Eu0bNjLhmvvNg%2F0ab89fdb-0072-4cbf-9937-9f4ea93987c9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Tehari"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "92e8511d-c806-4dd4-b284-4774a95dddf8",
@@ -108723,7 +108723,7 @@
     "name": "Sorshe Teler Chicken Tehari for 4 (Double Chicken)",
     "bengali_name": "",
     "slug": "sorshe_teler_chicken_tehari_for_4_double_chicken_",
-    "category_id": "a580e341-2f4d-47e7-b149-1a2e787ab102",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "90a525fc-14cc-d225-5f28-e4eccff25125",
     "cook_name": "Milia Zaman",
     "cook_image_url": "",
@@ -108735,8 +108735,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcXNynhkqIkWfr36oFnxbtA%2F0a53c159-5dcd-45ae-99ea-411f02293523&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Regional Platter"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "b5ba0ef4-f0cc-46ed-a6f7-ed7a4cdc6485",
@@ -109980,7 +109980,7 @@
     "name": "Tehari On The Go - Beef Kala Bhuna Khichuri (Light) For 1",
     "bengali_name": "",
     "slug": "tehari_on_the_go_beef_kala_bhuna_khichuri_for_1_",
-    "category_id": "a1ee9471-2917-422c-a280-14baec738d8d",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -109992,15 +109992,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FApAfa30IuUWKmVht_nx0NQ%2Fa0c63222-40f1-4a50-8395-0d202962c195&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Express (Rainy Day)"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express"
   },
   {
     "id": "38a02036-ff9e-4c3b-bc3f-e817ed508638",
     "name": "Tehari On The Go - Chicken Achari Khichuri For 1 ",
     "bengali_name": "",
     "slug": "tehari_on_the_go_chicken_achari_khichuri_for_1_",
-    "category_id": "a1ee9471-2917-422c-a280-14baec738d8d",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -110012,8 +110012,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNiCgOJ7_O0y8P-gX7VCGOA%2F42e5b52d-634e-4026-b0b8-fb7786f6e6cc&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Express (Rainy Day)"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express"
   },
   {
     "id": "c59829dd-3e04-46a1-b098-6ebb7b9f17ea",
@@ -110525,7 +110525,7 @@
     "name": "Tom Yum Chowmein with Chicken For 1",
     "bengali_name": "",
     "slug": "tom_yum_chowmein_with_chicken_for_1",
-    "category_id": "ae5ab50a-f44f-4fb1-83d5-b7a75e9a712c",
+    "category_id": "494c7959-08d8-4787-ac77-9bdc8e0f0b22",
     "cook_id": "32453011-1c93-fe4f-1421-a10c4b3252d6",
     "cook_name": "Eliza Alam",
     "cook_image_url": "",
@@ -110541,8 +110541,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/565659a7-2c49-4fa5-918c-f81d4f9fc375.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/c132b5cd-8aab-40dc-b476-97daa68a9224.jpeg"
     ],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Individual Snacks"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Love-Filled Snacks"
   },
   {
     "id": "1eab0323-63e8-fb2c-5d9c-aecd70921a6f",
@@ -110735,7 +110735,7 @@
     "name": "Turkish Egg for 2",
     "bengali_name": "",
     "slug": "turkish_egg_for_2",
-    "category_id": "61233e47-835a-40d9-ba1f-5c7a7d34889b",
+    "category_id": "68a16167-58a5-4b9a-87ff-e3a049b7530c",
     "cook_id": "8b0dd45a-fb97-4de9-ac1b-c18583f9e445",
     "cook_name": "FoodTribe by Alvi ",
     "cook_image_url": "",
@@ -110747,8 +110747,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjokbZLm9nk-Ay53cW23PYA%2Fa43bd6cd-ca80-406b-b1ca-992979d76862&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Around The World"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Egg Curry"
   },
   {
     "id": "382f59a9-464c-4b57-9cef-3f72e405329e",
@@ -110847,7 +110847,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FyJ5y4fHf70esggYflByn5w%2Fe1c2e1bb-ca8c-4474-9406-d171996a7bc4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Biryani "
   },
   {
@@ -111259,7 +111259,7 @@
     "name": "Whole Baked Boneless Ilish",
     "bengali_name": "",
     "slug": "whole_baked_boneless_ilish",
-    "category_id": "90ff43ac-54a5-45ff-9712-dad2316461dd",
+    "category_id": "e76d745e-a18f-474f-9f4e-27348502aa23",
     "cook_id": "cae0086d-dd1d-e879-0a5b-efa8dea9dcb1",
     "cook_name": "Mustari Panna",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/a8f467dd-4775-4b49-8ee2-51d36fe670d1.JPG",
@@ -111271,8 +111271,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fr6KgjWY8RGkwAi1BR6UFSw%2F7c0b49d6-a1e6-4b7c-98ce-9e626af5a5c6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Ilish Fry & Bhuna"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Baked & Paturi"
   },
   {
     "id": "48ebafc8-a392-42f1-8221-0187f14a240c",
@@ -111588,7 +111588,7 @@
     "name": "Whole Chicken Roast with Chicken Kabab Biryani For 4 (Eid Special)",
     "bengali_name": "",
     "slug": "whole_chicken_roast_with_chicken_kabab_biryani_for_4_eid_special_",
-    "category_id": "41588609-4fb0-4230-a568-b7c90ba72836",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "f49d40b8-1229-9f8a-b3ad-02f3fe48e36d",
     "cook_name": "Fahmida Luna",
     "cook_image_url": "",
@@ -111600,8 +111600,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOWBkfxTukPyjCqlBtothTA%2Fd09585d9-9a72-40a8-a49e-1a9fb99f8b21&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Tehari"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "66be30de-a5c9-4a88-b3ee-b63fa3df0bc2",
@@ -111873,7 +111873,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fcq1TQCd0jUqIjMlkwToaJw%2F8107d599-871f-425f-9a5a-7abd403db371&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -111881,7 +111881,7 @@
     "name": "Whole Deshi Duck Curry (1300 gm)",
     "bengali_name": "",
     "slug": "whole_deshi_duck_curry_1300_gm_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "2530b880-c892-2101-d92d-493a95a32c8c",
     "cook_name": "Tahmina Akter",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/1138d19f-3445-4c4c-aac5-b1bb314204cd.jpeg",
@@ -111896,8 +111896,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/0c052114-3fd7-4dfd-8bbf-143b7018022d.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/5f3be93a-09e5-40ab-b1f1-2e4b8f22f819.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "344787e2-7aa6-4474-bd2f-6b9869d2dcfb",
@@ -111976,7 +111976,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FfwiFJfVd_0Sx40xBArWJhQ%2F67a97bf3-e7d2-404f-a03b-2f003a68c050&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -111984,7 +111984,7 @@
     "name": "Whole Duck Bhuna 1 Kg + 20 Pieces Chaler Ruti Free",
     "bengali_name": "",
     "slug": "whole_duck_bhuna_1_kg_with_20_pieces_chaler_ruti",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "b7abf244-c106-457f-89cd-d0ab1cbb9ead",
     "cook_name": "Noor Kitchen",
     "cook_image_url": "",
@@ -111996,8 +111996,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fd7sRb8zsFESD6AanxszBmg%2F10c6a94a-bab7-4d13-92c7-8abcb796373a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "c60dc2bc-efd4-4de9-8303-0a03ac294274",
@@ -112502,7 +112502,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJ46njiXr8ECkDjEneW_Prw%2Fc3324150-3397-4d1b-8984-1461b69aca94&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -113107,7 +113107,7 @@
     "name": "অ্যারাবিক শর্মা  ৪ পিস",
     "bengali_name": "",
     "slug": "অ্য_র_ব_ক_শর্ম_৪_প_স",
-    "category_id": "22732145-d0db-43e0-bd4c-787405d10594",
+    "category_id": "494c7959-08d8-4787-ac77-9bdc8e0f0b22",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -113119,8 +113119,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJjfAEaE78UeVciEYJRDPMA%2Fff1844db-9431-499b-a000-006539f63387&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Roll & Sandwich"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Love-Filled Snacks"
   },
   {
     "id": "f3e331c4-36f0-442b-b1a1-05326825c19b",
@@ -113239,7 +113239,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzwUB7jEZ2UujN83eBilzJQ%2F2317c255-97d5-4d4f-9324-e3ad089156be&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -113321,7 +113321,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fu_B-fKF9dkWK1MZBjl6HBw%2Fdd9e97c1-9234-4bdd-b411-43d49f4f4e97&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -114032,7 +114032,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/a3ac697a-61b1-4198-9c15-86b509317852.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/37f36d06-a235-490b-ab2c-144baf17fc95.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -114659,7 +114659,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FCMeUNG0p0U6x_BBKqYFXmQ%2F58af7c2c-afba-4ed9-8053-3efaf2610bd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -115553,7 +115553,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F2qAuVVulEEG2kSbW8hvH5A%2Fa7fb45b5-55e6-49f9-85f2-6a980b53bca0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -116810,7 +116810,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTO1hlwNVvke9ywAivCoOsg%2Fc50effb2-cd02-4034-9b03-8cb3b8090eae&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -116850,7 +116850,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F9D7Uy9L470GVNrxBLj-3mA%2Fc3f3687e-2fa8-4939-b0d0-b6914bfd7fc8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -117198,7 +117198,7 @@
     "name": "দেশি হাঁস ভুনা ১ কেজি",
     "bengali_name": "",
     "slug": "দ_শ_হ_ঁস_ভুন_১_ক_জ_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -117210,15 +117210,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxyZ_ve7a4EazbK9PoXZszQ%2F59b02ace-1a4f-4246-ac19-0e8af352985f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "bcfccf3f-8961-4d4f-ac51-d77f66f5f8fa",
     "name": "দেশী হাঁস ভুনা (১ কেজি)",
     "bengali_name": "",
     "slug": "দ_শ_হ_ঁস_ভুন_১_ক_জ__1",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -117230,8 +117230,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FP8_8vGGJT02sUdd_ZvX4-g%2Fa1ba84bc-e7dd-48e0-b57e-5a648370cce9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "fb55452a-fbb0-41c8-8f6b-48a436696b6e",
@@ -119092,7 +119092,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fb7uKAbn9tUOxSQR021gvVg%2Fb34d9b59-87a2-408a-988b-1e9bd63c26b4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Chattogram Challengers"
   },
   {
@@ -119254,7 +119254,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjKlni7S9Zkq5VeIbjslUKw%2F8418f84c-36bb-4184-be17-3163afbd064f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -119522,7 +119522,7 @@
     "name": "ভ্যানিলা ও চকোলেট মাফিন কাপ কেক কম্বো ১০ পিস",
     "bengali_name": "",
     "slug": "ভ্য_ন_ল_ও_চক_ল_ট_ম_ফ_ন_ক_প_ক_ক_কম্ব_১০_প_স_",
-    "category_id": "786fa69f-b6c4-447a-aa1b-948befc9371a",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -119534,8 +119534,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFYc1IKOgV0q_5UYOejtipA%2Fff673b39-6d07-4841-8d47-fe46697b0856&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Dessert Express"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "342a16a1-60d0-4591-a1f3-0766b67e8898",
@@ -119582,7 +119582,7 @@
     "name": "মটকা হাঁস ভুনা (আস্ত)",
     "bengali_name": "",
     "slug": "মটক_হ_ঁস_ভুন_আস্ত_",
-    "category_id": "4341c798-bb39-445e-9ce4-7efe6532c3ef",
+    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
     "cook_id": "14f8051e-fbb1-4466-11ba-6975180b78d0",
     "cook_name": "Xinia Xaman",
     "cook_image_url": "",
@@ -119594,8 +119594,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fz-pNinXxu0KUnLduwJA7Eg%2Fbca3e216-2b0c-41bf-90e1-7b13218b4f31&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Meat & Others Feast"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
     "id": "0030e3f9-025d-8643-2e72-b797d6ecba47",
@@ -120285,7 +120285,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGfC8Fcsd0UunTMfbiQxfCA%2Fc2363606-c37d-4e53-b96c-d9047d67613d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -120305,7 +120305,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FRhfBEn0I-U697ZyswcmIOw%2Fafdfec88-335c-476b-9758-72bed2a2f54a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -120325,7 +120325,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FD1B66EGWBU64tL_P5AkDDA%2Fb2d8e2a3-a0f6-48ad-bc8b-45eff70b1b3f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -120921,7 +120921,7 @@
     "name": "ল্যাটকা খিচুড়ি সাথে মাটকা বিফ ভুনা (২ জনের জন্য)",
     "bengali_name": "",
     "slug": "ল্য_টক_খ_চুড়_স_থ_ম_টক_ব_ফ_ভুন_২_জন_র_জন্য",
-    "category_id": "a580e341-2f4d-47e7-b149-1a2e787ab102",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "14f8051e-fbb1-4466-11ba-6975180b78d0",
     "cook_name": "Xinia Xaman",
     "cook_image_url": "",
@@ -120933,8 +120933,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FmlkmJZ8kZEyUJmJBD8TX4Q%2F028e8287-1cb2-4358-a8ce-3b572a746fbd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Regional Platter"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "4906b9b1-fca8-4477-ab96-5c93da0ecb30",
@@ -121013,7 +121013,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fof70oIxNCU-BFqE4-VEBRw%2F3babce1f-0a60-45cc-a651-f558cd1f95be&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -121645,7 +121645,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/d8e63de0-8826-4b69-a402-f13a51aa539d.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -122419,7 +122419,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Ff1Snxilw6kOKEvsX3MENQQ%2F34077503-e443-4f64-9d0b-2ee9ec88ff1e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -122951,7 +122951,7 @@
     "name": "১ কেজি দেশী হাঁস ভুনা",
     "bengali_name": "",
     "slug": "দ_শ_হ_ঁস_ভুন_1_ক_জ_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "8fc94f7e-f481-4e9e-b69d-e973d8ef11fd",
     "cook_name": "Marjia's Kitchen by Marjia Mahmud",
     "cook_image_url": "",
@@ -122963,8 +122963,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FLVbLpIXwOEqMUKnHcygBlg%2F3828597c-707a-4180-a2f6-8012f6e3e342&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "fa336ef0-54ee-41b2-a600-70e182b056f6",
@@ -123035,7 +123035,7 @@
     "name": "১ কেজি নারিকেল দুধে হাঁস ভুনা",
     "bengali_name": "",
     "slug": "১_ক_জ_ন_র_ক_ল_দুধ_হ_ঁস_ভুন_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "d4908257-8b90-4a20-b7ef-d78265043104",
     "cook_name": "শখের হেঁসেল ঘর ",
     "cook_image_url": "",
@@ -123047,8 +123047,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FdgqBfv378kOGrfMVR2-d3g%2F271a9369-ff3a-490e-92da-0c3316a24315&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "3cc35479-bd45-4d17-8fd6-cc08d3e9a84d",
@@ -123416,7 +123416,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSCvtM60Xh0WgbX8msEmU4Q%2F502bfe83-9bef-425f-89d9-4a6b25434fcb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -123908,7 +123908,7 @@
     "name": "১ কেজি হাঁসের মাংস ও ১২ পিস চালের রুটি প্ল্যাটার",
     "bengali_name": "",
     "slug": "১_ক_জ_হ_ঁস_র_ম_স_ও_১২_প_স_চ_ল_র_রুট_প্ল্য_ট_র",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "41896889-b952-4338-b079-b285ed8e53e2",
     "cook_name": "Taaja Khabar",
     "cook_image_url": "",
@@ -123920,15 +123920,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FotNKwtrKXE2PP-Wkq7c1bg%2F9aadaf1e-19ca-4eab-97d2-f463be1716b4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "4e26197a-6a23-48b2-9785-855ac4a0e62a",
     "name": "১ কেজি হাঁসের মাংস ভুনা",
     "bengali_name": "",
     "slug": "১_ক_জ_হ_ঁস_র_ম_স_ভুন__1",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "e2e3705c-e567-4445-9928-5c0bdc56a013",
     "cook_name": "Bhalo Khailey Boliyen - ভালো খাইলে বলিয়েন",
     "cook_image_url": "",
@@ -123940,15 +123940,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FehkmTiNqskiXhYVaxKDmKg%2F0fa39c2c-c01c-4fa0-b13e-290e336fc890&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "5891825c-e263-4348-a85e-f7b26850024e",
     "name": "১ কেজি হাঁসের মাংস ভুনা (Boishakhi)",
     "bengali_name": "",
     "slug": "১_ক_জ_হ_ঁস_র_ম_স_ভুন_baishakhi_",
-    "category_id": "73cfe4c4-dd83-4691-9872-a3a186abfa45",
+    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
     "cook_id": "a60b96f0-f88d-4b9b-8904-597e8729d6f9",
     "cook_name": " Helen's Kitchen",
     "cook_image_url": "",
@@ -123960,8 +123960,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FXIKRWGPiSEOoXveyaFACTg%2Fd8ead97d-c96e-4f28-b554-9f048ee2db6c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Duck Bhuna, Kobutor & Quail"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Duck Special"
   },
   {
     "id": "fbbf751f-6fe2-421a-8be4-cbdee7817ef7",
@@ -124483,7 +124483,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIVxh5yhLUkSwEyPmbngRpA%2F85fb9ce3-9a94-4025-a6eb-73f3a8ddb58f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -124689,7 +124689,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FRBCJJeY1wUu5rVoAHMQXkQ%2F87f41f7f-e843-47ef-a750-71257196a3ed&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -126249,7 +126249,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FoCspVIo0C0SguieKP26AxQ%2Fa6f69272-9249-440a-9412-2e6e155fedd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -127954,7 +127954,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FeZxZVAGiIkKHfuVX09-A-g%2F0e252689-e8d5-40db-84c6-aeab20ce2f1a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -127994,7 +127994,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FmYr8XPXiIE2Ou2LK33Q1Tw%2Ffd77e228-7abb-4f1a-a37d-047645099406&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -128694,7 +128694,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F4sglTF_Ne0uQApX6UlnQAw%2F85417475-ee5f-4a07-b3dd-eaf0ed5e966d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -128902,7 +128902,7 @@
     "name": "১২ পিস স্যুপ মোমো ",
     "bengali_name": "",
     "slug": "১২_প_স_স্যুপ_ম_ম_",
-    "category_id": "e6d5c379-6eec-b600-02d5-4d54933d6e09",
+    "category_id": "494c7959-08d8-4787-ac77-9bdc8e0f0b22",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -128914,8 +128914,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F3fNGeWGSbEi24DcH8WqLYw%2F9cb4e043-0fb1-4414-8e54-fa11c2671290&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Momos & Dumplings"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Love-Filled Snacks"
   },
   {
     "id": "9824ad0a-6aaf-441e-bf30-2d50ac9c2ea1",
@@ -129394,7 +129394,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FqN57zS-BCECb0T6Kk8JCCg%2F4a603dc7-5d2d-4c5f-adf7-566ef00e528a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -131187,7 +131187,7 @@
     "previous_price": 650.0,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FCnBHIau7CUGG9Rbufn4X4Q%2F83e31569-583b-478a-9592-7214704d6bd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Duck Bhuna, Kobutor & Quail"
   },
   {
@@ -132450,7 +132450,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJwuKrDAk2EmzR3ada8z7lg%2Fd7b8b762-b0c5-44f5-aa56-6ee7b269aff5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -132590,7 +132590,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fc21nPHAn2Eev-4B843qNhg%2F4818837c-08ff-43e2-99ea-f0ad2523ae52&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Love-Filled Snacks"
   },
   {
@@ -132630,7 +132630,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FPtQDZx3OaEuchn0V7aEphA%2F826aac6b-0d72-4428-b506-45dbe5bab16f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
@@ -132718,7 +132718,7 @@
     "name": "৪ পিস ডিম ফুলকপির শাহি কোরমা ",
     "bengali_name": "",
     "slug": "৪_প_স_ড_ম_ফুলকপ_র_শ_হ_ক_রম_",
-    "category_id": "b531ce3f-c3e8-4e02-bd01-a18497daba0c",
+    "category_id": "68a16167-58a5-4b9a-87ff-e3a049b7530c",
     "cook_id": "41896889-b952-4338-b079-b285ed8e53e2",
     "cook_name": "Taaja Khabar",
     "cook_image_url": "",
@@ -132730,8 +132730,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fjx5wBzQUXEK4bPYdkaK26Q%2F350e7416-902b-43f1-bd3a-f8cdf001110d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
-    "category_name": "Affordable Meals"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Egg Curry"
   },
   {
     "id": "74995657-3f92-40fe-8f5d-f04ba49e0112",
@@ -132770,7 +132770,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUnUpfYLjX0-YU1OwqI7mSg%2Fb61fb973-db5c-48ce-83b1-02d2ec0d7ec1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -133070,7 +133070,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Ferj7Tu6CPkWi8Kd6LpKslQ%2F63d4a15b-64ae-4b5f-a7ec-4ad3abc77e26&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -133410,7 +133410,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FvoytEjIoyEOJEm7sGIFPMA%2F1eda485a-4012-4b0e-8b02-319c43870fc2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -133910,7 +133910,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcCHkPOiY_E-y_JHmZQAtRw%2F7a7debe7-1cda-4301-856f-b3607ed97733&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -134778,7 +134778,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FAptA68zU00aGcVxakngUNA%2Fcffcb593-3423-4cd8-a7ac-e8a279ee77c0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Honey"
   },
   {
@@ -135442,7 +135442,7 @@
     "name": "৫০০ গ্রাম ঘিয়ে ভাজা লাচ্ছা সেমাই ",
     "bengali_name": "",
     "slug": "৫০০_গ্র_ম_ঘ_য়_ভ_জ_ল_চ্ছ_স_ম_ই_",
-    "category_id": "786fa69f-b6c4-447a-aa1b-948befc9371a",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -135454,8 +135454,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FnFe6wDiO80qJA-2hJVwDEg%2Ffc606ee1-4160-4ca0-88b6-e752dbb9bc07&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Dessert Express"
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "46bbd761-6471-4152-b3d0-8b1f8df04a0f",
@@ -139499,7 +139499,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNYvo9aDOQky9ujhoZ_j6pA%2Fe99e5584-12d1-4f3c-80c9-ee97b5e4e920&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -139519,7 +139519,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FPNwLiVDVX0qZyKlNzWaq5A%2F387eec3b-db0b-444a-a7b2-c824f5e849c3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Egg Curry"
   },
   {
@@ -139922,7 +139922,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FpJy1vIovhEWuQIAP9kpb2g%2Fd1c6357c-d016-4684-8a51-c632dbd3316a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Express"
   },
   {
@@ -140764,7 +140764,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fluz-uYE3pEWwGQqpG2ZndA%2Ff3747f32-29bb-4655-b40d-6946ca798f87&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -140884,7 +140884,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F6haEhwibf0WAEbCV0WMNEQ%2F290c8649-ae58-4254-9e4b-f0b3ad1a34ad&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-16T03:09:45.931756+00:00",
     "category_name": "Patties "
   },
   {
