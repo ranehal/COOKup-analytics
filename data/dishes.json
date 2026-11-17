@@ -96,7 +96,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOM8pOGVClky3XQtnjWOOPA%2F5ea44aa2-1911-4508-843b-c7b1c4ba8a5b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -616,7 +616,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FZU9g_FOG10ax1EqSHtrxpw%2F2d481281-8606-4a69-ad53-9c406f8b9865&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -1046,7 +1046,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F6zz95doAnEO5zeqXt9VeKA%2F6112b940-26da-46dd-86cc-f9bca365d77b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -1141,7 +1141,7 @@
     "name": " Chicken Reshmi Kabab platter For 1",
     "bengali_name": "",
     "slug": "_chicken_reshmi_kabab_platter_for_1",
-    "category_id": "5a572ce5-79d2-4acb-85e3-62236c1307c4",
+    "category_id": "9b924d59-e83a-4e02-8e0a-2af490388064",
     "cook_id": "868f5ac9-c8f1-2bce-11b8-7f57bcf4449f",
     "cook_name": "Fahmida Sharmin Tumpa",
     "cook_image_url": "",
@@ -1153,8 +1153,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFn1CMAsBjk6vgdAMU_ukzg%2F6bbdcf7c-1df3-46c6-808f-61229f530253&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Kebab-e-Cookups"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Signature Main Courses"
   },
   {
     "id": "6a688cff-bf96-227e-c014-e4b2fb9a6fb7",
@@ -1509,7 +1509,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FP73z9GDN9UuM9IY_l9VrnQ%2Fda1d051d-faa7-4d38-b075-647487bd0eaa&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -2305,7 +2305,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjuS9a7c8G0i2x0EkFmquWQ%2Fe02cb5c7-c318-426c-8eaa-ec89cb719b25&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -2594,7 +2594,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F7OMuMFG5SE-1KfkIq2_79Q%2Fe50342cf-6465-4c7d-8158-91d28d3c20e3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -2758,7 +2758,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxNt01QCoI0mbsYw9SdUdXQ%2F6f079b4c-bf53-4e39-a70f-52f92fe6fa0a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -3175,7 +3175,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/1ca14b64-d6b5-4608-b04c-841729500c89.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/33caab74-5648-4f03-9e0c-10429257ca11.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -4170,7 +4170,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F5O3nzoKeWUCBmntrTo_mNw%2F9ce8d43a-7600-4edd-b390-b34a45ed83e2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -4192,7 +4192,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/51425132-2299-4834-9b9c-d031201d7f0b.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -4212,7 +4212,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FPVvqZ1U6PkySMADixMnScg%2Fbfbd938d-d5fb-4854-a560-4f6bf72f3a91&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -4232,7 +4232,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQ08ciEgZMkGZXsD8aAszTw%2Fa4bd3a77-2178-4569-ae92-550e448af825&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -4452,7 +4452,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Feu1YEkZaZkyaNof7p8G5bA%2F05198fc8-93c7-4a10-920c-4f3b5aaea5e4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -4492,7 +4492,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FAC9IFEztjkmv-hZz077uBA%2Fab266342-f9fb-47b4-8b82-a2bb9385bd48&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -4512,7 +4512,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FX-wJSN0xfEyjxiQOdshakA%2F515d9296-7f73-4c7d-b381-305473d9d24f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -4532,7 +4532,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcPTYt8x8AUaE4RmlBlsznw%2F12920f8c-073f-4407-a403-2a41d6ece573&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -5894,7 +5894,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQWutjN2F2O8cwZF4Qo1WMg%2F16922596-2865-4281-8ab9-13d3ab21a96c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -6042,7 +6042,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGTEcZGfVtUa718nHXYXeEw%2F9c5ad05f-cdcd-4d3b-a673-d77c3f74a6a6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -6062,7 +6062,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_juIYbFaGUmAzVP0sTR3LA%2Fa24c2657-a61b-4760-8e06-cdab0e6fba0e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -6144,7 +6144,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/78ecee3c-a9d0-4aeb-8a0e-d5180f31591b.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Doi"
   },
   {
@@ -6207,7 +6207,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiVrfnV26Y0mhvpUzUoupIw%2F05bad30d-08fc-4497-814a-19e5b3689ed0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -6227,7 +6227,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOdicthCAM0-3TvOI0IA7CA%2F6ac34ab3-ca2f-4a77-9ba5-d2921296b206&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -6247,7 +6247,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F-F5HIegmRsQdygRw6j44cg%2Fd2627ba4-12ca-4c5c-8bfe-c1731e13512d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -6327,7 +6327,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiBqZzEjYFkeN86Gt6P3cYA%2Fa57dc779-369f-4e7b-a2b1-789c2cc7f687&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -6347,7 +6347,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNxTlEDPoHkuybJXDwHbDLQ%2F662d7400-6b18-41fe-b7a8-c6121f43fad0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -6367,7 +6367,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUOWT99in0kiZa8WETW_5LQ%2F9c8ba717-8aee-41df-ae94-e91d4053540c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -6387,7 +6387,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FWkte8jy2V0yrllsDVqDd7g%2F0c07fd7a-1f71-4b2d-9419-f0733b4b4f91&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -7666,7 +7666,7 @@
     "name": "1 Kg Misti Doi",
     "bengali_name": "",
     "slug": "1_kg_misti_doi",
-    "category_id": "3bdeea0f-fd71-432b-bae8-487a6763f244",
+    "category_id": "638de263-ad81-b0d8-92b2-3295a7829a32",
     "cook_id": "2008b536-f7c8-16f9-d392-d09aeb27ae77",
     "cook_name": "Nilima Rannaghor",
     "cook_image_url": "",
@@ -7678,8 +7678,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fqp5UQembZEySNgK6p_fyCw%2Fe7297d69-221f-4280-b9ed-1ac1938002a8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Fortune Barishal"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Doi"
   },
   {
     "id": "c8b39f5b-4519-4a60-88ee-52fa45f068c0",
@@ -8004,7 +8004,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTUlzqFB3zUS1hrcoA_49cw%2F24716ff5-48fe-408c-8b97-ad3b4d283e53&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -8368,7 +8368,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FDoS0E4t5HkWtHWHkmSbaKg%2F67815131-fa81-47d6-a86f-d95aa1128ac5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -8432,7 +8432,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/554d5e37-1c66-4930-a6fc-d2c535a9b45b.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/ccd7b58c-81ad-4274-917c-c8d789b40787.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Dates, Dairy & Nuts"
   },
   {
@@ -8912,7 +8912,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxCubSawyT0SG4I2CQRzKNw%2F903cb7dc-36b6-4661-b579-1c501d2666bf&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -8936,7 +8936,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/9252b35d-23db-4e0b-a1e5-0550e0614d2e.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/a9de8e0a-559d-4694-97f6-74c58c700710.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -9141,7 +9141,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0HJntaVOyEC8dP4l7QVxmw%2F185c679a-6893-445d-949d-6c913bf4dd9d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -9161,7 +9161,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSHBUwyclvEKo_Xz1x0eH2A%2Ff768ab14-3f78-484a-80f2-59915c8f19dd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -9532,7 +9532,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/33eda91b-ea68-4876-bb1b-4928b775e26f.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/b0b9133b-5c97-4700-a952-8e60d951a968.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -9600,7 +9600,7 @@
     "name": "1 Kg Sweet & Sour Curd",
     "bengali_name": "",
     "slug": "1_kg_sweet_sour_curd_1",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "638de263-ad81-b0d8-92b2-3295a7829a32",
     "cook_id": "a28513a6-6fdd-4bc4-b4c2-f7d6c45aa33f",
     "cook_name": "Sabrina’s Kitchen",
     "cook_image_url": "",
@@ -9612,8 +9612,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fwk1YChUnrUKKjz2lUgnTxQ%2Fbd4c79c9-95f7-4ce2-89e3-25cb6a28f494&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Doi"
   },
   {
     "id": "b755b4cc-8894-47c6-9733-82bb857d6820",
@@ -9632,7 +9632,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzLRVt5SIxkeXM4K7hX1oIA%2Fb7fedd5a-76a2-4b06-8b19-e3e778307c81&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Doi"
   },
   {
@@ -9775,7 +9775,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbUGsdoHd-EWRjYTlWTrtZw%2Fce2efd61-b9a8-49b6-8cc1-98ab36e47b58&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -9795,7 +9795,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fu7muEnK3M0esxfH3kFhtkw%2Ff4c5f866-81f5-4534-964b-365b7812eedd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -9815,7 +9815,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FwqJVUUMFskaKKDTPRYMZ1g%2Fe5231c1a-5e12-47f7-aa53-bf14bfbb895c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -10677,7 +10677,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FP1tZQg2OJ0iAGpG1UIuckQ%2Fa9b3d304-7a74-4414-80e0-5445f936566f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -10685,7 +10685,7 @@
     "name": "1 Litre Faluda Drink",
     "bengali_name": "",
     "slug": "1_litre_faluda_drink",
-    "category_id": "69e13df7-3847-45e2-84d2-636adc191086",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "82273577-bd7b-080f-752a-979cfa7f2e1c",
     "cook_name": "Baker Bees By (Tania Akter)",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/bd118083-fe32-4562-87bf-9f810beb5cf7.jpg",
@@ -10697,8 +10697,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEjyV4WDCYXvlIiBZ4_fuBg%2F80df42c6-4c25-410b-b36f-dc691fa6b2b0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Drinks"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "abd795d2-de23-cc85-736c-14e92e42fa16",
@@ -11042,7 +11042,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Far-RxPrCkUuq7BW2et6NuQ%2Faf0d0b6f-97fd-47db-9db6-48b99f0984ac&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -12733,7 +12733,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/7b9ee337-751a-4e6b-bed9-29e1b81c69b7.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/23047d69-7c7a-4b8e-93ae-1fcdbed5c029.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -12753,7 +12753,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_haThuwuGUqB8PlwkOq03w%2F57602fae-e688-44c3-9a28-003dffe402c3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -13127,7 +13127,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fk09ao8UGzEanLL_ojjY6ZA%2F03034a9e-d97e-420e-aeef-875aefb9f45e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -13502,7 +13502,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fk3EGMiLrSU629OvoGdaCOQ%2Fa3a073fc-e01a-40e3-a7d7-21e4d55b12a2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -13745,7 +13745,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbFxgUy0-5kaun7tUi5pvYg%2Ff54e8fef-dce8-4781-9ce6-534c7d8fa3bb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -14004,7 +14004,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/5f9f35d9-d832-4e50-b109-a761b512940f.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/c9cfde6d-1c78-4cf6-98fe-89525f709c4e.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Dates, Dairy & Nuts"
   },
   {
@@ -14415,7 +14415,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbzoWA_sVekm_XksSsFvbsw%2F6eb97313-9464-434f-b3d6-c14706ae1133&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -14523,7 +14523,7 @@
     "name": "1 kg Sweet & Sour Curd",
     "bengali_name": "",
     "slug": "1_kg_sweet_sour_curd_2",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "638de263-ad81-b0d8-92b2-3295a7829a32",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -14535,8 +14535,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FBK48X4AyUkylXFb_D2JOLg%2F112bea65-d9cc-42cb-96c7-e3b09fd319d5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Doi"
   },
   {
     "id": "8799eb5b-a084-4849-9312-91dbab7b20ce",
@@ -14707,7 +14707,7 @@
     "name": "1 litter Special Faluda with Homemade Ice-Cream",
     "bengali_name": "",
     "slug": "1_litter_special_faluda_with_homemade_ice_cream",
-    "category_id": "b884a4db-cda0-4811-a3c4-45544543b7fa",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "82273577-bd7b-080f-752a-979cfa7f2e1c",
     "cook_name": "Baker Bees By (Tania Akter)",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/bd118083-fe32-4562-87bf-9f810beb5cf7.jpg",
@@ -14719,8 +14719,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fw0_7tOjBCPtsU4qrCNNq8w%2F2498fdc2-7919-4b9b-8525-10103a9214ed&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Faluda & Ice-Cream"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "8a03099d-4c16-4932-ad33-10ed46c38ca4",
@@ -15518,7 +15518,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/c7c35f13-0b73-4233-8182-97e2fae792a8.png"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -15723,7 +15723,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjZpxwzaJbki4xmvvCPq8VA%2F2a6e254a-403d-457a-80d1-a7e8eb5ca5f5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Doi"
   },
   {
@@ -16008,7 +16008,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/c063a127-2f60-4be8-9bdd-19f06b9d9e4a.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/f390080e-2ad4-4929-b3d2-056956dcebe1.jpeg"
     ],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -16155,7 +16155,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/5dbb8414-0910-40e8-82aa-8e05420e6bbd.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/f18a6ba9-00d7-402a-bc49-53cd70dd872e.PNG"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -16177,7 +16177,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/ae12024e-e477-4f9b-b4c6-a8c2746edea5.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -16527,7 +16527,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1pCu2oOknkeZT2SREdXDNA%2F89c57df6-3699-485d-a606-49bf9ef6f313&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -16547,7 +16547,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fcx_Qvr99_USpwfOx0rofcA%2F517cca00-ec7b-4210-a69a-5395514a6546&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -18293,7 +18293,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJkvy4XqAv0KTlhXe9pccnQ%2F4ec706d7-794b-4c93-a3e4-95cc1d90b3e8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -18313,7 +18313,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FoOkb-g_OK0iHlif_SkQyMQ%2Fc201b456-32bc-4c46-a882-387894cbc433&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -18333,7 +18333,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FVKAaGApM3065Ex0qx5DN7Q%2F26c8612e-eec2-4000-9e19-93e06ebbe679&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -18353,7 +18353,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FA69n51VUb0ujQQhFijQffA%2F16ddb84a-ca9c-43c4-b3ac-d08f758f8757&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -18373,7 +18373,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FfI2qxZCb4mXXT5O-OwYNMg%2F9383d4e2-c79f-4559-ba0b-b31a2196f676&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -18393,7 +18393,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fshk9MyM-AESC3lajhOwI-g%2F419b489e-1041-4311-85cc-82a18f53fde6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -18413,7 +18413,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FwUhVn2K5-0eGrg9ZVzYDrw%2F720af1f0-3ce5-4dad-bdec-bf8118ac9bb3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -18739,7 +18739,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FhwGWWl3olEqdacK__ME_cw%2F72cf7c8a-6ed3-4b77-b5c8-332e5f0dda7e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -19471,7 +19471,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FRWSBYWZWdUuy5VWM4LNP6g%2Fe43522a3-1809-47fb-a181-873c65172bf0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -19491,7 +19491,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxBOXwHxokEuk2ryxz9hjAg%2F9746356d-0ec9-4b2d-a26d-6cf0a643372c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -19511,7 +19511,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSt2YvWvTCeUoLvOfLIhTjA%2F40af5e8c-1185-4a6d-b15d-bd86a8e7d67f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -19531,7 +19531,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F3mnf2-HvZEWG742GhcnuuQ%2Fc394437f-9da3-4b6a-ad07-169176223103&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -19551,7 +19551,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJE5-aEJLTUWUHGsCWh9oXA%2F5141ac01-b773-429a-8334-474505ee819f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -22609,7 +22609,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FgVNSc1rBXEeBEiLj6P5KhA%2F96787877-4b59-4e10-8697-aa4c0aeb2fe3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -22629,7 +22629,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FgXG9HZKb6UuvA8tUu6pDyA%2F8a44223b-e686-49a6-be2c-6ef69b21ea84&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -22649,7 +22649,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUGludFwqp061uOIlO3cBSQ%2F189c2ae2-96af-4312-b11e-dfdbbdc82829&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -22669,7 +22669,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FDAZUJsAGDU2vGn-XAZC2EQ%2F6065cfba-6314-4ded-8810-54a294f420f2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -23214,7 +23214,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F6BH0CAcAKO1ulp_zwROtzg%2Ff0e4ced1-5c2b-457f-a0a4-c904f4e75af4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23234,7 +23234,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxBEKXPI7NEGiYzE1BylgPQ%2F9d4355d8-3f93-4b69-9d0f-c0b54e23c97c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23254,7 +23254,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrSjaUXyoSkOFkIcdja79UQ%2Fa1445f0e-4f28-4cb6-83e0-a55a10caa933&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23356,7 +23356,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FgwtESSuGN0W8XF_WdbsDgQ%2F53419d4e-2673-4902-9327-e024fbad3f66&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23580,7 +23580,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fj6-W6xN2p5fNS3EjvOXQ4Q%2Ffae32779-85b4-4077-9a85-7aeb3c900077&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23600,7 +23600,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTDN0hCF6VUqjECrfQsfWVw%2Faca729a3-6f37-41bb-9568-02b0d09c67d5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -23964,7 +23964,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FsqlMVWYt8EGm28cprR7xkg%2F5b6c7e68-41ef-48b5-9c25-807c0d88a0b4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -24884,7 +24884,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F5viX46m3X0uJhW61WSoDPg%2F9545b67e-5839-4812-9413-faa06e085f5d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -25563,7 +25563,7 @@
     "name": "10 Pieces Malai Shahi Tukra",
     "bengali_name": "",
     "slug": "10_pieces_malai_shahi_tukra",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "0103d9c9-933a-4186-b678-b91a0c5b621d",
     "cook_id": "43f78e88-39e0-5151-0aff-b005a0b424c6",
     "cook_name": "Saima Peari",
     "cook_image_url": "",
@@ -25575,8 +25575,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1-YtV7jFdUcAyGDxcIZACw%2F77f2da26-699b-4ee1-bc88-da651ee55790&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Shemai & Shahi Tukra"
   },
   {
     "id": "7b9e2d33-1900-446b-a7c5-7d475bcc304d",
@@ -25820,7 +25820,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FsQzGL2Ki_UG1JHwYTsdEqQ%2F1459e0eb-f5b1-4977-a1ce-32ee99bd3bf9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -26462,7 +26462,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/d90bc36f-eff1-4005-9d20-1cd75beac66d.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/9e73167e-15f0-442d-b2c2-f1fbbf300619.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -28090,7 +28090,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcNIAQ8vjQUWzmwCW6J4f6g%2Fb927861d-b1b5-4ef1-8327-a0e8dec69a52&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -28110,7 +28110,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FoN4ZUX0GYUmPCltXbIN-2Q%2F7a53bbf9-94f7-4182-af13-ce7d6e2e3dd3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28154,7 +28154,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFAqp5EvM00O02EouQN2xUA%2F60709fa5-198b-491d-b6a8-a425e13cf42a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28174,7 +28174,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FgTkiMCZd5UGalcauZwVzZg%2Fab0ae6c6-93a6-4abe-95e2-3233c619fe7a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28194,7 +28194,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJMdqTePvE0ONBdJaO1Z6Nw%2Fce8a9790-84ba-4c0a-9daf-4dfc2da9e007&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28214,7 +28214,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fk5yptICoOkCaLok6NM2rMw%2F2140658c-0e7f-401c-8a19-a5434a7e698d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28234,7 +28234,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fum9WwSnfakqEaA2pOEZ8lQ%2F6f2c3ae0-1ac3-4cb5-bb8d-a1ff62b4d06f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28242,7 +28242,7 @@
     "name": "10 Pieces Shahi Tukra ",
     "bengali_name": "",
     "slug": "10_pieces_shahi_tukra__1",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "0103d9c9-933a-4186-b678-b91a0c5b621d",
     "cook_id": "a28513a6-6fdd-4bc4-b4c2-f7d6c45aa33f",
     "cook_name": "Sabrina’s Kitchen",
     "cook_image_url": "",
@@ -28254,8 +28254,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FaYeTt3DUb0q6EUrT4-bV1A%2Fd457c4e9-07a6-4290-90dc-ba7058da4bf2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Shemai & Shahi Tukra"
   },
   {
     "id": "01662ed3-9f54-4cee-a864-f52e2909cc36",
@@ -28274,7 +28274,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0y5mAVSf7kyoZPUuKQnMNg%2F23647421-3c51-4848-9ae8-2da3a24b95c9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28294,7 +28294,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fv05-LIXljEm1aneZOSRYhQ%2F479d79b7-cbf2-4953-9eb4-985b753d13c2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28314,7 +28314,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fag5r01gZ5k2CsK98xTxKWA%2Ff362fa0f-0e3c-4c71-8747-99559974a22e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -28374,7 +28374,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Feiskknk8zkiojb4LdHcm1g%2F22524bec-cbbc-447b-a7b2-370cfaee39af&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -29519,7 +29519,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUjXi6X_ZbkSfUu1wwv4ppQ%2F55822c4d-2297-41b0-afe1-8af82174edde&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -30254,7 +30254,7 @@
     "name": "10 পিস মুগপাকন  পিঠা ( খেজুরের গুড়ে ভেজানো)",
     "bengali_name": "",
     "slug": "10_প_স_মুগপ_কন_প_ঠ_খ_জুর_র_গুড়_ভ_জ_ন_",
-    "category_id": "cb27f8fc-7207-4240-bd58-640a8aa967bd",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "da970784-43c0-d87f-118f-21899278c992",
     "cook_name": "Milly Fahmida",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/e07e58bf-99e0-4c7a-8ab7-7c48f3cedb4f.jpg",
@@ -30271,8 +30271,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/85f7d772-0f53-4c4c-940b-7f83bf0942a8.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/e84174ca-d4bf-4c50-9d52-1d1c1e780bf7.jpeg"
     ],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Pitha Festival"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "69e79900-26a0-7f9c-cea8-91cc5f5c6801",
@@ -30497,7 +30497,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F3I4KRZgA80SHExxVNAwiKg%2F4bd56572-b0d8-436c-a54b-fc602f34694f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -30517,7 +30517,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUxCIur5K10eJkd3_dGRSBw%2F0145317f-0220-4834-b7f8-571da618f958&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -30680,7 +30680,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FD4CdiyVO0Uyu9EuHAnZDoQ%2Fc7b12bc4-a7ef-44d8-8086-34a22b600872&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -30822,7 +30822,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbcrQorjUt0u5ZlWOkQIwhA%2F90cba802-885c-413c-808d-cd17a2645e68&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -30862,7 +30862,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYyofel4IrUmvr0NDtvLENw%2F28445b97-2831-4a50-97e5-6d0d68a81347&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -30882,7 +30882,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzZCsAsv150unTKtab8zZMQ%2Fa5cbf40d-51f5-4ac2-a286-f6806a9501da&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -30902,7 +30902,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F7fqu6QyqjkmOJWyjvg3yCA%2Fc6b15c1c-bd60-4995-807c-5b07adbb7f90&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -31231,7 +31231,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQCZ9oAzOTkK0t5gJKT5Rwg%2F4f33b1cd-80c0-4140-b895-f969ba6bd411&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -31810,7 +31810,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FlhWKgHNeYkmQE6VIEGR4lA%2F00d3219d-f82a-42b4-90a4-86c2c0aea467&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -32344,7 +32344,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/db39f5b3-088f-400e-80af-48c96dd36411.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -32509,7 +32509,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FLfF4GfTQZ02VQvNhrUmR3w%2Fc87f3eae-dd69-4e70-b88e-157288e91281&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -32629,7 +32629,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiuPYcVIYLUiA6K4aXuG30Q%2F6e89ef1e-d5b8-421e-83e5-c5e8d7880849&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -33113,7 +33113,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FZTqtVmg4E0ix-5XCi7HanQ%2F4be042da-1f04-4446-bf9d-d3163b2f48c5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -33133,7 +33133,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FWBpusOcXcEeE9Il--gvUBQ%2F6dab7f86-261b-4132-b13c-3a2662baaec4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -33153,7 +33153,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F6Jeyv03HBUy6c126fx68Tg%2Fbb96518b-be52-4435-9ac5-cd3864fa9e42&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -33961,7 +33961,7 @@
     "name": "15 Pieces Mix Pitha Box ",
     "bengali_name": "",
     "slug": "15_pieces_mix_pitha_box_",
-    "category_id": "757f6917-0717-49a4-b9c9-9535bbc1d25e",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "f49d40b8-1229-9f8a-b3ad-02f3fe48e36d",
     "cook_name": "Fahmida Luna",
     "cook_image_url": "",
@@ -33973,15 +33973,15 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIai5mEGqAinsPwKX6P-8dA%2Fd9e4df0a-9557-4bd6-8fff-dd09030142c4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Pitha Surprises"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "4a916262-7ebd-38d9-0f57-9e277abb2977",
     "name": "15 Pieces Mix Pitha Gift Box",
     "bengali_name": "",
     "slug": "15_pieces_mix_pitha_gift_box",
-    "category_id": "757f6917-0717-49a4-b9c9-9535bbc1d25e",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "43f78e88-39e0-5151-0aff-b005a0b424c6",
     "cook_name": "Saima Peari",
     "cook_image_url": "",
@@ -33996,8 +33996,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/4b130876-76cc-4737-960b-474bdb6a2460.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/16f20f52-9b56-4f66-9740-abaf7ac5fc3e.jpeg"
     ],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Pitha Surprises"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "eb6f0f29-b5e1-cff9-f964-c28f1cfeb97b",
@@ -34739,7 +34739,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FHcDAnjK91EirsqCGZrdDtw%2F6ed2e86d-8abf-4ed4-a110-d5487aa47fd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -34961,7 +34961,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fduepnmp2i0-6_zyfOox5Fg%2F6e0bc9fa-a186-47ed-8822-c8d92e921ce6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -35369,7 +35369,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FZttqbKglG06ixfUJBKCV0g%2Fb3aac670-6e12-41ce-a827-df6be02f3119&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -35429,7 +35429,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FKt8me0cUm0WG24Rvi8uytA%2F1c0770fe-ba50-4445-86f9-3c3c0f146a8b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -35449,7 +35449,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FyBXLG9nP30ifNYJqAwc97g%2F919c9403-aa1c-4190-9433-db0d70b1776d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -36026,7 +36026,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/030a4701-cf1f-42fb-9458-012dc5555daa.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/2f1523d4-1e5c-4d69-a478-b3de21d7cc18.jpg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -36689,7 +36689,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYFA_j2wMoECpQz566N3IRg%2F40f36601-4e94-4c6f-b393-5c10e47725a5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -36914,7 +36914,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJYtr4t0ut0edIazA1zxRcw%2F215aedaa-106d-4752-baf1-361080d41503&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -37218,7 +37218,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/e8dedde1-fb70-4cc2-b48f-8f583f25ba38.png"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -38494,7 +38494,7 @@
     "name": "20 Pieces Chita Pitha with Smoky Beef Bhuna (500 gm)",
     "bengali_name": "",
     "slug": "20_pieces_chita_pitha_with_smoky_beef_bhuna_1_2_kg_eid_special_",
-    "category_id": "757f6917-0717-49a4-b9c9-9535bbc1d25e",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "14f8051e-fbb1-4466-11ba-6975180b78d0",
     "cook_name": "Xinia Xaman",
     "cook_image_url": "",
@@ -38506,8 +38506,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbPMCgU4Lqkyx2LTQ-HB0rA%2F5c2ac65f-be5a-46c9-ab02-891750940ba7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Pitha Surprises"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "7ecb7058-bc65-4738-9c98-a0461f55cd00",
@@ -38993,7 +38993,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGS8Ub3HkGUu8LxAfE9C3vg%2Fdf3fa022-3f05-4f3b-9077-8143b8a070b9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -40423,7 +40423,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0t88cOD3Gkaq_XFjU4ualA%2Fdff637ae-05d1-411d-bcd2-1561802ead13&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Dates, Dairy & Nuts"
   },
   {
@@ -42343,7 +42343,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOh0Q8vGNCU-wnJNVyeLQhA%2F23ce0b5b-8fe6-44b4-bac5-45d532120486&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -42572,7 +42572,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/04bdc69e-486a-4985-920b-edaec4f6846b.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -42798,7 +42798,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/70a50a4b-4f06-4db1-8862-ead386f31037.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/add09278-da1f-45f2-8e3a-210400fd4131.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -43101,7 +43101,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fw6I9Ze2Ot0y81RJ8AqVyGQ%2F820b2920-a6b8-4e42-a6c3-6281252337d0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -43295,7 +43295,7 @@
     "name": "30 Pieces Mix Pitha Gift Box",
     "bengali_name": "",
     "slug": "30_pieces_mix_pitha_gift_box",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "43f78e88-39e0-5151-0aff-b005a0b424c6",
     "cook_name": "Saima Peari",
     "cook_image_url": "",
@@ -43312,8 +43312,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/6c78280c-be95-4ba2-b0aa-993565b090f0.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/5d1d99b3-11fc-4df5-9ade-5a6dfa11317a.jpeg"
     ],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "3fde9c1d-d596-4cf8-940a-c4df865b6d28",
@@ -43540,7 +43540,7 @@
     "name": "300 gm Booter Halwa",
     "bengali_name": "",
     "slug": "300_gm_booter_halwa",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "6ef42dcd-4bf6-41d0-bbe2-eca1a946c1ac",
     "cook_id": "a28513a6-6fdd-4bc4-b4c2-f7d6c45aa33f",
     "cook_name": "Sabrina’s Kitchen",
     "cook_image_url": "",
@@ -43552,8 +43552,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FWOT9qmPFrkWqkwsX8BfJFw%2F1b502ac1-39ce-4c66-96e7-04a3c97bc7fc&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Booter Halwas"
   },
   {
     "id": "a4c2d73d-6250-4813-b630-1293715800dc",
@@ -43886,7 +43886,7 @@
     "name": "300 gm Jorda Shemai  ",
     "bengali_name": "",
     "slug": "300_gm_jorda_shemai_",
-    "category_id": "0ccc9e9d-720e-4f79-8719-d08a95e6d296",
+    "category_id": "0103d9c9-933a-4186-b678-b91a0c5b621d",
     "cook_id": "a59aece9-0f1e-4386-f95a-14d5d4726b25",
     "cook_name": "Nazma Sultana",
     "cook_image_url": "",
@@ -43898,8 +43898,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNxSR5SMC-0qIz8bXnOCloA%2F0c68df0d-5b18-4efe-b282-7d735382a3c9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Desserts"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Shemai & Shahi Tukra"
   },
   {
     "id": "e2e8aaba-dad7-42ba-8444-4472a2ed4c00",
@@ -44423,7 +44423,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1UCRiRwuKkOgFJojilnnOQ%2F613a883b-6bab-4ac2-9ca3-3298324416f1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -44663,7 +44663,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQ7rK8rhJiEKH2egsEgLCkQ%2F9b2322b7-9b0a-4dba-bd0a-f1e13960a30c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -44723,7 +44723,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FWPQhENx7ikiEGxNdJsNBNA%2Ffddfd9ea-888e-440b-a36a-223e9074ab49&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -44743,7 +44743,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fei_NpNZOOECp56q9s4jlzw%2F5a0f65ab-b6dd-4959-a0da-a59008f2d8d1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -45131,7 +45131,7 @@
     "name": "350 gm Beef Sizzling",
     "bengali_name": "",
     "slug": "350_gm_beef_sizzling",
-    "category_id": "4341c798-bb39-445e-9ce4-7efe6532c3ef",
+    "category_id": "9b924d59-e83a-4e02-8e0a-2af490388064",
     "cook_id": "acf4a3b8-80ff-4305-9433-5fb85e0c6d8d",
     "cook_name": "ZAHA Food Factory ",
     "cook_image_url": "",
@@ -45143,8 +45143,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F2M7vqZ4HzEallOWTN1My9w%2Feb2ee351-a84e-4222-bead-5b00ecf7fa2f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Meat & Others Feast"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Signature Main Courses"
   },
   {
     "id": "44f53743-bbcf-4e79-bb5d-307be931edf0",
@@ -45303,7 +45303,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FHy1oEcfN40CKM43ghtJtHA%2F51e2a5fe-19c7-4590-95c6-2ce139c6f2c7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -45623,7 +45623,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FStW5lu2g8Eu2LBTBIBxy-w%2F688ebd2c-2d69-473f-a464-1c26125ec555&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -46353,7 +46353,7 @@
     "name": "4 Pieces Chicken Donut (Frozen)",
     "bengali_name": "",
     "slug": "4_pieces_chicken_donut_frozen_",
-    "category_id": "841713ef-caea-42b4-bc3e-1c7de9da5a6b",
+    "category_id": "2e19c558-ca11-4cad-a02e-7ec51c19759f",
     "cook_id": "e2e3705c-e567-4445-9928-5c0bdc56a013",
     "cook_name": "Bhalo Khailey Boliyen - ভালো খাইলে বলিয়েন",
     "cook_image_url": "",
@@ -46365,8 +46365,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FpA7MgaFprEWlpqWAHIKcmQ%2Fc373fe3d-cf65-4bce-99ff-eb0b04213a00&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Under 250 !!"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Donuts/Pizza/Cheese"
   },
   {
     "id": "5992b9e2-2189-4087-82dc-14cb6bd012cd",
@@ -47408,7 +47408,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTh1LQVSvIUSyppBncUClmQ%2F542b1c8f-a589-4cee-addb-82d8bce9f61f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -47815,7 +47815,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fwbvu0vw1JUSsJ_Zr2mTjlQ%2Fe585b9e1-f07e-4de7-9724-f508e0327802&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -48894,7 +48894,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMPP9HG6CR2t4_Uy8dgIjPw%2Fb20fb7c2-bcb8-4371-ba22-5c4263b5495c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -49223,7 +49223,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FW_-7gTeq1EWWy47UQYdF9w%2F5df6a73b-4588-423d-86cc-4c41cd2d05f6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -50028,7 +50028,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FHnCUJ0edikeuQmN_H77xeg%2Fe0216130-9e99-4c7a-b965-8e3969de4047&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -50191,7 +50191,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FPyuHKuAk6EetObs2e2Sodw%2F5d3a1437-623c-4491-b941-599483260834&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -50601,7 +50601,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F6lnUBkkP10CkggidDCy9zA%2Fba5e1696-9699-4e81-b0c4-519d97fa5362&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -51206,7 +51206,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F3YXEjOtyrUS2yiVRWUipNg%2Ff2399e95-1900-45f6-a401-0e230de346c1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Doi"
   },
   {
@@ -51226,7 +51226,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrwAB44v26EWGiDjNZDW6Nw%2Fad58e3b5-4d33-4798-bb99-9e7bf618379f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Doi"
   },
   {
@@ -51436,7 +51436,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/d709420e-17e4-41b1-85c0-ae652cb28719.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/476a5710-8220-41b8-b3bb-fb551bc41758.jpg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -53226,7 +53226,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/ad1bfb90-abd4-4c0b-a34b-3f33e5a67521.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/91e77c74-0029-46d1-97ff-2902f94df8bb.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -53734,7 +53734,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FWxdEcPyx3EiV-QJJe1HomA%2Facf7be05-2cd3-4f52-9b12-ed34356d07d7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -55010,7 +55010,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNg9k00j3xEStRhB6fHIn3A%2Ffd725031-ecc9-448b-9be9-191e298eded6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -55215,7 +55215,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fdi_RAIjZckinQ5Tw4Gh4sA%2F30073c65-a8ed-4149-a2d9-a36698fcbcd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -55395,7 +55395,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FHT2F2sTVDkC240qPSp_PgQ%2F5e621bce-31bb-4302-a66d-3232bc2df911&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -55563,7 +55563,7 @@
     "name": "50 Pieces Pitha Dala",
     "bengali_name": "",
     "slug": "50_pieces_pitha_dala",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "43f78e88-39e0-5151-0aff-b005a0b424c6",
     "cook_name": "Saima Peari",
     "cook_image_url": "",
@@ -55575,8 +55575,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FES3ynMva_UW0YaI2qkD68g%2Fec54fdcf-7c55-4756-9370-754e00b6f41f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "27145f22-7bc1-0639-b4a1-ac38f84d3a42",
@@ -55605,7 +55605,7 @@
     "name": "50 gm Ginger Tea Masala",
     "bengali_name": "",
     "slug": "50_gm_ginger_tea_masala",
-    "category_id": "4e31a7fd-fd73-4a8c-beba-d701fc75df1c",
+    "category_id": "7dc69cce-d4f8-4b8e-8373-0527c2f87387",
     "cook_id": "e5e69440-5745-752b-7b51-6bc0ffeb25ed",
     "cook_name": "Tanjila-Tun Nusrat",
     "cook_image_url": "",
@@ -55620,8 +55620,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/a0798ef7-8c14-41f9-a98b-047f25436b6b.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/a92f820c-3652-4fa0-8384-d635d31e09ee.jpeg"
     ],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Quick Spices"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Others Groceries"
   },
   {
     "id": "cd2d4ac2-a83a-4530-8be8-cee7e12f5b52",
@@ -55680,7 +55680,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMamXyo4nmkG_7nsNFGiSvQ%2F356a1cf7-b208-4001-8abf-9731cb854455&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -55820,7 +55820,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIKFIEKHJu0iBr11XzCMX6Q%2Fe8ca2177-6a58-4f7a-9fe1-2dfa6c73506b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -55940,7 +55940,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F5w2yXjB9_0yOpbLpXHtkbg%2F8af60999-78c5-491e-bc0f-e1e8f3365bd6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -56630,7 +56630,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FCSX6pwWMF0a4emX08nl_bA%2F74c6dadb-e4d1-4ab8-ac5e-c3f4740f1127&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -57467,7 +57467,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_V3nMk6ATU2TMeQ3UZjXjQ%2F0366afcb-c50b-4fa1-a432-38dd48d5d622&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -57738,7 +57738,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FexIdHeW1nESY3RSGAyr8IA%2Fb72c7009-9488-4fc0-831b-ba3392a0ef06&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -57778,7 +57778,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNLPgq5AHWUCk5KQTD4SJkA%2F604e4502-add0-4d01-b7f3-3f9d9c2e6eb7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -57798,7 +57798,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIHTca0uklUmv9JxXyCkGSg%2F40921bc0-8418-42b5-8ea0-38b0e1887c0b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -57818,7 +57818,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FP8XUFFdLuESMS89gY1pEzg%2Ff0c6d073-394c-4555-a518-5323f2075696&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -57838,7 +57838,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrYvko5tMIk2XA1r54APm3g%2F29c46698-318a-45c3-834a-72ac84fa56cb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -57878,7 +57878,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FCrAtJRwbmUWyb-n_Zqm4Rg%2F1414a295-736a-434f-8e1f-b8630f96d5ba&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -57898,7 +57898,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJE-hdYgnZ0W6gRT2bDPNvw%2F570ab078-b569-4eb2-bcba-7bc5192ff3c9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -57938,7 +57938,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFrD-yP-i8UmTdlNTF79bDg%2Fd8e37568-bf5a-449c-85ce-91558b54b911&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -58018,7 +58018,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fw5_V24ipJUWCE2OvM1MXaA%2F14f1de32-db61-4f72-ba32-669a02ff890e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -59725,7 +59725,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0nvh4wvrn026G7ZAgLJl2g%2Fb1f17557-0acd-482d-bab4-852d3228008f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -59745,7 +59745,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxIJkSwKi9k-8n2Cbnh6rTw%2F56334e84-f46e-4356-ab92-45066b5cd52b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -59765,7 +59765,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0oSCaRrJqU2BPbM5dw1J_g%2F83892f83-e285-498e-896b-08aa1bdac104&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -59927,7 +59927,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFSlSO3eth0-hNpfAKjz0kQ%2F1fcf80cf-424a-4ccb-8f38-41f155f9a25c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -60718,7 +60718,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FuH8lvzNSFECq7bp7CHWhTw%2F6e22996e-378a-4925-a2f6-0c8ec33b3ab2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -60760,7 +60760,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/76c21f70-5e79-41db-b175-fa434bae7c77.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -60780,7 +60780,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fj7pHmPCsDUGsPsVntdXdEA%2F52588709-1aa0-4796-bb80-12376feaf3d6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -60868,7 +60868,7 @@
     "name": "500 gm Falooda",
     "bengali_name": "",
     "slug": "500_gm_falooda_",
-    "category_id": "b884a4db-cda0-4811-a3c4-45544543b7fa",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -60880,8 +60880,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjF9jajZx9UetbGfgVjJrCg%2Fbfb3f0f6-bad2-47e2-b8e2-2e7e3288b8e6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Faluda & Ice-Cream"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "d1a522e1-7ad8-43a6-8187-323be7e4eb6e",
@@ -61732,7 +61732,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQK7mZ-8Fug8vacm5TpkC6w%2F65fcd1b2-490d-4145-b73b-80a73ee24acd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -61980,7 +61980,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFQINaS0w1UqYce4SAzuGJA%2F972ccfbf-e893-473d-8f3e-beb6dd46685f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -62000,7 +62000,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQIPfE6vc1kyE4nsJha8kDQ%2F4de3a022-5ed9-4438-a622-75e664a030d0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -62658,7 +62658,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSZVxV5wZ40iDh9Zyzw19Zw%2F04beb72b-6843-41b6-954f-f47d22054851&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -63309,7 +63309,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0hOK6ht67kqGRcX0XQyksQ%2F54f1b0cc-a4d8-4060-9798-1e3780a286a6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -63329,7 +63329,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FlriSSDXAkESPAhyDjVyDqw%2Fa9649516-b987-4128-970e-96e60aa0b271&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -63349,7 +63349,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FZvaSQYgMJUO3FZnsY5Mw-g%2F47807285-045a-4608-a1be-996d42428e57&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -63549,7 +63549,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQvWrvn3pKEqr7p1-4tfQsQ%2F0a99cd17-2c66-48ec-9ad2-37545d612763&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Doi"
   },
   {
@@ -64037,7 +64037,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQIi3vQegHEqj8xUyKNcOJg%2F6d73314d-7bbf-4637-ac9a-c7257fc8c83e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -65068,7 +65068,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEscXPFLu6kWGosJJ8CjmGQ%2F997d5211-f8c2-4e16-913c-d69e246f6f97&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -65308,7 +65308,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbU7r2hWVYbu0GEVuzc8xDA%2Fbdd490ed-787f-4d49-b3c0-5c02da2875eb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -65328,7 +65328,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fh0sgvkdfbEGO9FGHiSDxaw%2Fabcfc415-4043-4167-a300-b96b4e8a0a24&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -65348,7 +65348,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FtfWXMBVahU2qlsN1WP5b-A%2Fd9f2b249-62c5-4e05-b4ed-709f0f04aa41&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -65391,7 +65391,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/996b6018-3105-4b73-979b-3d35f1c532d3.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/526f5ff4-328d-40a8-afb3-fb98ae78113d.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -65800,7 +65800,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FaB1rg3_UoEyibNaWptBUPw%2F4276df4e-1b96-4bf9-b182-e5daa06058fe&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -66068,7 +66068,7 @@
     "name": "500 gm Sweet and Sour Curd",
     "bengali_name": "",
     "slug": "500_gm_sweet_and_sour_curd",
-    "category_id": "355707ac-b42e-4b3c-b7ef-a2c7376053fa",
+    "category_id": "638de263-ad81-b0d8-92b2-3295a7829a32",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -66080,8 +66080,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiHXa1XHZJ0a5URN-Fdz6yw%2Fca13ae14-5ae8-4eb9-bfcb-2f090ca75ce8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Refreshing Dessert"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Doi"
   },
   {
     "id": "8cb2c496-3721-4a38-aa50-a9a471a9369a",
@@ -66388,7 +66388,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTNTiFAqKAUuuKGEKA3SvEQ%2Fd656ac4c-a2e9-4340-8a0e-6953099ed79e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -67199,7 +67199,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FhDyuvYhsOUK9_NUvMntbug%2Fc1ef8e61-5084-47a7-9380-0c3bc6ea503b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -68599,7 +68599,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fu7KeGgUs406u0lZRTPGHAw%2Fe4852c18-78b8-45c8-9b38-e22ba3c865af&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -68759,7 +68759,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F8z6dM32CDEu6jSanJmO2tg%2F8146adea-ea62-4b66-a26d-8e4c8dd9217b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Signature Main Courses"
   },
   {
@@ -69324,7 +69324,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOJyjfW_XP0qNkoJdkJkEoQ%2F2f0f8afe-ed34-401d-9757-03b4069337c8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -69464,7 +69464,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FULq8OHRVxUi4xyEo5b1Q1w%2Fd439dfa9-b053-4cf5-a4a6-06ec783a07db&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -69564,7 +69564,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYkDJRw6lN0uJk9rqKULr_A%2F534aa805-c348-41d3-9d16-f8a2a57ee261&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -70070,7 +70070,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FhNkpATjs2EGCLTTsFTYi0A%2F611d779e-ffce-430c-af56-a74e6232003a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -70090,7 +70090,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNvB5HNQF7kK-8JwsmBhDsg%2F04192023-0764-400e-aecd-13095e3a28fd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -70156,7 +70156,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/a70d2d4f-efa6-41db-91a0-a39937791a29.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/3ed6f082-5a78-4ce3-9564-344122647f5e.jpeg"
     ],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -70379,7 +70379,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FLQbHiEL-jU-NGalw5Jwukw%2F30ecbd91-f3f9-4560-a4ed-eac779c88c8d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -70992,7 +70992,7 @@
     "name": "6 Pieces Chicken Donut (Frozen)",
     "bengali_name": "",
     "slug": "6_pieces_chicken_donut_frozen__1",
-    "category_id": "8742ccef-7690-47ca-a99e-18d9b0dda2a9",
+    "category_id": "2e19c558-ca11-4cad-a02e-7ec51c19759f",
     "cook_id": "1ebd35dc-bbfb-0ca6-c1dc-2792b6ca9a03",
     "cook_name": "Kamrun Nahar Minu",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/8ecfff86-7771-4564-a03d-36d14465326e.jpg",
@@ -71004,8 +71004,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FROKm1rndkEq7i3Lsqsy8UQ%2Fbf6423c0-d737-4886-8194-95fcc751c930&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Frozen 250!"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Donuts/Pizza/Cheese"
   },
   {
     "id": "c8241048-9aff-4e77-bd1a-9b20922a9a8a",
@@ -71024,7 +71024,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSBAkyP-ad069Gpsgkiqaig%2Fd346210e-ef24-47ed-85b0-e6ed1cf0d931&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -72305,7 +72305,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNsA6cR5PPEq9bFK-mf9Q9Q%2Fdd9e393e-1e5c-4230-9f7d-5b318db370aa&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -72525,7 +72525,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F9lqjgz4rPEe1Sxdg7rA7Ug%2F4b3c0cb9-2ef7-4236-bc75-87dca34a289f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -72967,7 +72967,7 @@
     "name": "6 Pieces Plain Bhapa Pitha with Three Types of Bhorta  ",
     "bengali_name": "",
     "slug": "6_pieces_plain_bhapa_pitha_with_three_types_of_bhorta_",
-    "category_id": "cb27f8fc-7207-4240-bd58-640a8aa967bd",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "f49d40b8-1229-9f8a-b3ad-02f3fe48e36d",
     "cook_name": "Fahmida Luna",
     "cook_image_url": "",
@@ -72982,8 +72982,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/ec9865b0-2740-4539-b4e5-3bc843127634.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/26b01025-e009-4b55-8940-a9cee331b717.jpeg"
     ],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Pitha Festival"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "e8095850-99de-4aaf-a297-b92d7775df25",
@@ -73292,7 +73292,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxEnUKeI7pkmRZAOwpzG-dA%2F44993f2a-58ce-4159-a8d5-4abd9327fe00&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -73374,7 +73374,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FL2HKB4le7zKyAEGWDOvhmg%2F47fe17ab-f3ff-4b5e-989e-ca31102f07d4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -74170,7 +74170,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fcw38TbK66ki1QxauiAAqjA%2F4951c9bd-cda6-466f-bc3b-5555b9ed70e6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -74845,7 +74845,7 @@
     "name": "600 gm Nolen Gurer Payesh ",
     "bengali_name": "",
     "slug": "600_gm_nolen_gurer_payesh_",
-    "category_id": "731c4cef-696a-4887-b702-abb7c1d9048a",
+    "category_id": "cfbd355d-aa2d-4b88-8e2f-9fef9244fcd1",
     "cook_id": "a283a0d1-71f9-2d86-fcfa-bfec0d0d539f",
     "cook_name": "Elachi- The art of cooking- by Zeba Rahman",
     "cook_image_url": "",
@@ -74857,8 +74857,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1fK2O-g52kWK3oq5_YhQ6A%2F534ac601-6f83-4f68-a8d4-428e8ea7bf2d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Kheer, Payesh & Firni"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Express Dessert"
   },
   {
     "id": "8377a011-b838-4e99-8832-e40b3a81f242",
@@ -74957,7 +74957,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FX3NfKZRVNpAWXhE_tX9Jiw%2F80556bf6-cb6f-45e2-b60d-4715992a0de5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -75065,7 +75065,7 @@
     "name": "600 gm Shorshe Tele Mutton Tehari ",
     "bengali_name": "",
     "slug": "600_gm_shorshe_tele_mutton_tehari_",
-    "category_id": "4ebc1eeb-af2a-4b9a-aaa4-106a7846fa7f",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "3dacf156-5d58-42f3-aa68-ef81ed2ece84",
     "cook_name": "Juicy Bites",
     "cook_image_url": "",
@@ -75077,8 +75077,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FeeEFGDYlSkufdYT8YLLYng%2Ff7bd21e6-a4bf-4dc2-8678-b57829d2f19d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Ramadan Meal "
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "473a1ea1-53b5-4c90-8d3e-0ad43218fc92",
@@ -75946,7 +75946,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FwQ50BBVL5UuGK2cvNPMrWw%2F21c1f874-813f-4c51-99d8-2130f248f549&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -76086,7 +76086,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FnlSHvIaYHEirwVr3EyX3zw%2F7609cd70-8bca-42bc-ae2b-5e9f4f39ee75&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -76369,7 +76369,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEwuRgkM2jUKET4EtuyUShQ%2F74fcf314-cc72-4787-9723-3863f9c97379&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -76389,7 +76389,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FtXyJ3hM-f0WLReAi0u8QCw%2F6e491f28-a0b7-4422-8950-1926c1c03861&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -76891,7 +76891,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fk7GINRSEtEa06AEv5FERhw%2Fa4521a76-55a7-47e7-9f4e-3ce53df53cc6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -77299,7 +77299,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fz7zjB5ldn0y0bySQfiGh-A%2F7816a169-08bc-4406-8408-6156d6cc376d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -77666,7 +77666,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fct6X3ZsEcki8v3ZWI1s5nA%2Fda2e5c99-af5b-47f2-b2c6-c229ef372037&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -78119,7 +78119,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FlxovKKN7fkWd3upN1J5fOg%2F267d1361-55f9-4e95-846a-735c5409e348&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -79263,7 +79263,7 @@
     "name": "800 gm Biscotti Delight \"Summer Blast\"",
     "bengali_name": "",
     "slug": "800_gm_biscotti_delight_summer_blast_",
-    "category_id": "fe1b1587-c9f6-4c14-a635-c6cec60c6aad",
+    "category_id": "3846c765-267b-4199-a0ee-481ea7e31de6",
     "cook_id": "7a3325f0-23ee-d57a-238d-f9565473338c",
     "cook_name": "Dessert Stories by Patisserie Chef Kafia",
     "cook_image_url": "",
@@ -79279,8 +79279,8 @@
       "https://cookupsapp.s3.amazonaws.com/media/225cfdfe-deb5-4679-a78d-af74c761175d.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/6a007372-bdb1-4ecd-aff7-919866f5af13.jpeg"
     ],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Halloween Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Jar & Tub Cakes"
   },
   {
     "id": "d3bf95b3-4143-4d6d-a845-082fe120c4d8",
@@ -79299,7 +79299,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fs5W_00NBbU2oRQgv4SDE2A%2Fda8fa56f-e67e-45b8-88ef-8789e3875330&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -79559,7 +79559,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F4kcm38dWiECBifgoD99ByA%2Fc771085d-c227-4b8d-8505-77d402a393fd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -79807,7 +79807,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FAk5_nZR0OEecdLQweCYuhw%2F73a87c56-9cc8-4e8d-a01f-1dacc8dc0730&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -80249,7 +80249,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FbAS3U9Q0Kk6jh67-jSwixA%2Fccc79c71-7058-44f8-bd9f-0e654ed0a3a2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -80412,7 +80412,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FM11vERebhkGf1iz4VoDFpw%2F80c083da-d94c-4b3b-a1d1-95ea63cf0edb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -80652,7 +80652,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FRD5qY6Ox_UqKBBtMcX3GHw%2F45840100-bccd-4d80-a27c-e143e4aa9724&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -80852,7 +80852,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F4_qvQkiMxEivUt8smGVY9w%2F126b0a7b-ecb1-4c01-a0a2-98f56e011d71&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -80992,7 +80992,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrdF68hFEVkWds-AVzxiEWg%2Fce31bc1c-6f86-48bf-b7fb-d7b651843dd0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -81012,7 +81012,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FDHXJ3vJSmEKSdAIXq1G6HA%2Fac29fcaf-5a8c-4c70-8e7e-52160a4ff6ca&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -81981,7 +81981,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzbP1mLCF3EWsGzqCl1Jtaw%2F21215c21-a8b5-4a1b-8958-a4908173d5fe&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -82161,7 +82161,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Ftrdv2GWPQ0-BSPPwr-le5Q%2F3eb9306d-d32a-4a69-853c-10e8e713d653&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -82201,7 +82201,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_X7pJok8f0O348CtKEdJQA%2Ff022f521-67fe-4e42-b8e6-52cae236d8a0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -82417,7 +82417,7 @@
     "name": "Beef Biriyani with Egg For 4. Eid special ",
     "bengali_name": "",
     "slug": "beef_biriyani_with_egg_for_4_eid_special_",
-    "category_id": "4ebc1eeb-af2a-4b9a-aaa4-106a7846fa7f",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "7be377a3-c113-4c51-baca-8912dbe2e014",
     "cook_name": "Farzana Munni",
     "cook_image_url": "",
@@ -82429,8 +82429,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fc3dL8OeHBUGqjDR1fs_QGw%2F248125b7-359b-4b8c-8afd-dc17682a6217&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Ramadan Meal "
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "3ccfe033-2a36-ced1-0a49-2598736395e3",
@@ -83022,7 +83022,7 @@
     "name": "Beef Khichuri for 3 ( Eid special )  ",
     "bengali_name": "",
     "slug": "beef_khichuri_for_3_eid_special_",
-    "category_id": "4ebc1eeb-af2a-4b9a-aaa4-106a7846fa7f",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "a60b96f0-f88d-4b9b-8904-597e8729d6f9",
     "cook_name": " Helen's Kitchen",
     "cook_image_url": "",
@@ -83034,8 +83034,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FG5MiNcXkYEOwHB18QEkcaw%2Fb778cd53-43c9-4429-9881-250be44a3e37&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Ramadan Meal "
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "8b5e1fab-2741-4374-9a76-4bba8b58e34f",
@@ -83603,7 +83603,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Feg983bYPM0W6BkEUKWbVWA%2F56acef64-2dea-4a58-8e0e-5613a751db11&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -83663,7 +83663,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEMW8toy1AU2fwoYPIHE39Q%2F424a55c9-31f8-4d4a-a468-aca144bc8703&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -83823,7 +83823,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrG0RQmkztEegzY7KT59W0A%2F191ed625-0155-44ba-9fb7-0558e4c93d62&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -84568,7 +84568,7 @@
     "name": "Bhuna Khichuri Platter for 2",
     "bengali_name": "",
     "slug": "bhuna_khichuri_platter_for_2",
-    "category_id": "f32c3cdc-4953-b687-a3c2-249bdc7f1371",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "14f8051e-fbb1-4466-11ba-6975180b78d0",
     "cook_name": "Xinia Xaman",
     "cook_image_url": "",
@@ -84580,8 +84580,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIt606yuHSqPqunelrizLEg%2F8c8d822f-664c-4904-af7a-5f805c9ea5ad&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Regular"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "ed157328-f010-4212-b6f9-060dcd59cd5b",
@@ -84700,7 +84700,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FQaTS6qJlpnVVz8BabMLTCA%2Ffb2f05a0-2e6e-4f95-86ba-d2dcc9bf8a27&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -84720,7 +84720,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzNO8rFJZ52flm58aNXHvCA%2F1c5f7466-4ae4-4416-9fd1-5d32e9acc2fb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -84962,7 +84962,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fol7zmqKJGEuyZ98KNIIyHA%2Fd760b0b0-5296-4b56-a08d-63722a002ebd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -84982,7 +84982,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FKtHrzwpuDEeyo_dfX01A-w%2F19d091a2-797c-43bc-a873-fb6174314e94&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -85042,7 +85042,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FHxG-vd6LCkStw8_U4KoLIQ%2F7052691c-b05b-451f-b695-a61a365ee859&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -86177,7 +86177,7 @@
     "name": "Casturi Restaurant Style Whole Chicken with Gravy",
     "bengali_name": "",
     "slug": "casturi_restaurant_style_whole_chicken_with_gravy_",
-    "category_id": "5d066280-d83c-4373-b6b8-9b92756240d7",
+    "category_id": "9b924d59-e83a-4e02-8e0a-2af490388064",
     "cook_id": "acf4a3b8-80ff-4305-9433-5fb85e0c6d8d",
     "cook_name": "ZAHA Food Factory ",
     "cook_image_url": "",
@@ -86189,8 +86189,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFMIE1XSB70KbbDxBURivLw%2Fdde0b08e-5159-49e4-adbe-8cac414c6ee3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Exceptional Chicken"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Signature Main Courses"
   },
   {
     "id": "0f843b4b-d22a-4564-ad80-5b3af5b84916",
@@ -87178,7 +87178,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FlS1mK2MVZk6iuDddhC-iPw%2Fe4698a29-5301-4774-aaf2-a083c9a65369&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -89342,7 +89342,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0eGGmfo_ykSb7EjWQYGezA%2F7c5dd54f-4fca-4f53-ac52-a6b8ac1bd7ff&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -90712,7 +90712,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fz5ui6nR6RkOpO2TuJOKQrA%2F81dfd0db-2c16-42de-9e61-957647260561&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -92434,7 +92434,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FazU6cQfDzkiTTvkDH1UZRQ%2Fed26a147-769f-47b0-8d26-08244407563e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -93305,7 +93305,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F8ieKZm5zgEWJydWziwP1kw%2F1089f310-8c82-4454-bde4-c729760df1a9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -93313,7 +93313,7 @@
     "name": "Duck Bhuna with coconuts milk and malai and Chita Ruti Combo",
     "bengali_name": "",
     "slug": "duck_bhuna_with_coconuts_milk_and_malai_and_chita_ruti_combo",
-    "category_id": "3ca8f4c8-2a00-487d-9eb0-378f2d622045",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "934ba8a6-f7d8-3da4-6cd9-9808af3f4afb",
     "cook_name": "Samroj Sultana",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/c88db0d4-b4ff-481b-9270-a7d528f1709f.jpg",
@@ -93325,8 +93325,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxLJOlNOg1BUPKzRQf2OB5Q%2F2b0a8a29-9f90-4e43-9154-7b9ca41dc730&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
-    "category_name": "Duck Special"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "cee23260-885a-4afc-ba00-67ebf3476612",
@@ -93345,7 +93345,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FYDLizlqI_Eq6AGfr80dmEg%2Fc9af6a80-4e39-441d-9de0-41d44411a8c5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -94653,7 +94653,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFI2ZWIXcu0K8dU_co1T3wg%2F012412b7-1f36-4428-9822-ca4813a914d9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -95096,7 +95096,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGvxkJTKtY06GOVs2G5AZJg%2Fd94aa556-6db3-46b3-b40e-d581e964a0dc&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -95591,7 +95591,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOnUT2xW1lkqeXa18UBGxEg%2Fadab4057-c6bc-4b78-8de3-d39da0f0971d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -96127,7 +96127,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fx-Ki1osHd0azDaAu8edc5Q%2F4e50c7e6-a823-4a48-bd6c-5fd90cf05df8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -98389,7 +98389,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0C0W7N0UGEmnuVN41jxA3g%2F1f3aab3a-075b-43b0-a7bd-6b08f4d4e963&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -98409,7 +98409,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FKq7gk7j6uEys3bTlBZ3Bxg%2F6dd162ec-49c8-49bd-964f-90934d6487d3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -98449,7 +98449,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FmYhKMmolIUGi_XPw8VbIwg%2F96214f6f-a896-4571-8d46-9064b482e2f9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -98589,7 +98589,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0XK1OsM1a0KSiiewj2mxPg%2F2ef20323-5038-4b26-af1f-f10e02b6eb3d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -98909,7 +98909,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F95gU_kUcZkC7XCEWbmfD_A%2F14355b75-ec6a-4874-9fbf-860cd73319cf&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -98929,7 +98929,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F0RzAAKUOY0iZbOYsOgpJQA%2F3bdc8f01-d2a3-4c79-9107-4b899e711d51&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -98937,7 +98937,7 @@
     "name": "Kung Pao - Thai Prawn Red Curry with Steamed Rice For 3",
     "bengali_name": "",
     "slug": "kung_pao_thai_prawn_red_curry_with_steamed_rice_for_1_",
-    "category_id": "e74c9afd-ae5f-483e-9905-a63f0ad7ee23",
+    "category_id": "9b924d59-e83a-4e02-8e0a-2af490388064",
     "cook_id": "6e33052a-f5e4-40c3-97d1-54bdfdf0916d",
     "cook_name": "Tri State Eatery ",
     "cook_image_url": "",
@@ -98949,8 +98949,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMvqOM-JsfUOsGqucLt5SIQ%2Fa3ff3bd0-7ca6-41c5-a953-3c275948e56a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Thai"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Signature Main Courses"
   },
   {
     "id": "3ee30664-672c-4ced-98e1-bef891e590f4",
@@ -100692,7 +100692,7 @@
     "name": "Matka Beef Bhuna (1 Kg)",
     "bengali_name": "",
     "slug": "matka_beef_bhuna_1_kg_",
-    "category_id": "4341c798-bb39-445e-9ce4-7efe6532c3ef",
+    "category_id": "9b924d59-e83a-4e02-8e0a-2af490388064",
     "cook_id": "14f8051e-fbb1-4466-11ba-6975180b78d0",
     "cook_name": "Xinia Xaman",
     "cook_image_url": "",
@@ -100704,8 +100704,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FZwUiF3ub9ES0SbLxwGa0Kw%2F34ba9826-d6a0-4a94-9f06-59d664318b62&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-12T02:25:45.565067+00:00",
-    "category_name": "Meat & Others Feast"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Signature Main Courses"
   },
   {
     "id": "26ac869a-7834-3f50-d806-dd45d9e8de9d",
@@ -100744,7 +100744,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcYOoE5Uk4ky9E6HqLsPDJQ%2F2d39002e-531c-4fdb-8b36-c8c8fe85667c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -101598,7 +101598,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FM1uo_ylfL0-YXmNVi8WQHA%2Fd577ad32-d356-42bf-afab-050489addddd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Signature Main Courses"
   },
   {
@@ -101658,7 +101658,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FvGfrNuPWPEW3jOpT0dhqEA%2Fb670eb6e-7f99-42ab-84f3-4dee1d74b638&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -102217,7 +102217,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FqPpqqwFz2BOsKZtNx67UWA%2F7fa88ffc-b891-4253-a778-208eac933a65&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Signature Main Courses"
   },
   {
@@ -102485,7 +102485,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FjYI4sc-e1E-6m_oQew5LTA%2F0ab2d50a-1dcc-4e81-889f-32bf738f28b2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -103083,7 +103083,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F8cUTYSKyI0CNA57hnNTxzQ%2F0d7ec833-e0c4-4116-99fd-225e7ee86472&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -104045,7 +104045,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FqgqfehU6I0qIJpJ-_hmZfA%2F2488e97a-18b1-4e13-be40-888b8618e950&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -104053,7 +104053,7 @@
     "name": "Pitha Combo for 5",
     "bengali_name": "",
     "slug": "প_ট_স_পট_ভ_প_প_ঠ_ভ_জ_পুল_ত_ল_ভ_জ_প_ঠ_দুধ_চ_তই",
-    "category_id": "757f6917-0717-49a4-b9c9-9535bbc1d25e",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "2c6198bf-531d-47b9-80e3-b435fc4bdb72",
     "cook_name": "Achari Hat",
     "cook_image_url": "",
@@ -104065,8 +104065,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FtzxCLGScM0K_FibVdD4fMw%2F9044557f-29c6-4bea-8050-2edc4dee164a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Pitha Surprises"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "e293ecb4-dcbd-41bc-b042-655e3f29255c",
@@ -104105,7 +104105,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEmD35itFw0uNIDk3aEQreA%2F504dde89-7ca5-4bc9-9146-953882f3f03e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -104133,7 +104133,7 @@
     "name": "Pithas Combo For 5",
     "bengali_name": "",
     "slug": "pithas_combo_for_5",
-    "category_id": "757f6917-0717-49a4-b9c9-9535bbc1d25e",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "2c6198bf-531d-47b9-80e3-b435fc4bdb72",
     "cook_name": "Achari Hat",
     "cook_image_url": "",
@@ -104145,8 +104145,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fqf62NEIuJkeJQk5oHl4MAA%2F815a568d-0327-4973-8700-3021969bdca3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Pitha Surprises"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "72182c58-d3fe-4142-ad5c-a81b6aa1313b",
@@ -104768,7 +104768,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FfCEQ-nttOkeLFcMwL0cNng%2F412d8441-61c6-4019-ab61-bd3df36d965e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -104948,7 +104948,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcuV3Sw4NUUeIKoBh-dSMsg%2F125e8632-a695-4fb3-ae68-2878d50ff130&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -104968,7 +104968,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMfWQYQTLrUuU_cFOuWQ5yg%2Fa75edac0-ae69-4062-b010-58d57889ac18&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -105688,7 +105688,7 @@
     "name": "Puja Special Pitha Thali",
     "bengali_name": "",
     "slug": "puja_special_pitha_thali",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "a59aece9-0f1e-4386-f95a-14d5d4726b25",
     "cook_name": "Nazma Sultana",
     "cook_image_url": "",
@@ -105700,8 +105700,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FtEJWPkr6fUmKapjG5Q8y2w%2F95fec4d4-82d6-4462-93dc-cba09b4d5c32&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "01346bbd-6e4a-1be8-68f1-e91820555a76",
@@ -107070,7 +107070,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fc5goGJorH0eTXkRz4gPLew%2F2a6af7d8-9fce-4720-853a-67d2e4d1d18d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -107090,7 +107090,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FhkS1jLxZnUqyYHkdJco6Fg%2F49e0d90e-28cc-4dac-bb49-325507d50296&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -107414,7 +107414,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fx7Kn2yzjMkuGd1I84HYk_g%2Fd70c597d-ded4-4613-ad39-387e233b04cb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -107636,7 +107636,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/d5f7aed3-f2b4-4759-beac-e96a21471ab3.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -107772,7 +107772,7 @@
     "name": "Shahi Tukra with Caramel Twist (4 Pieces)",
     "bengali_name": "",
     "slug": "shahi_tukra_with_caramel_twist_4_pieces_",
-    "category_id": "b252986b-064e-4d59-a0eb-479ce495792d",
+    "category_id": "0103d9c9-933a-4186-b678-b91a0c5b621d",
     "cook_id": "acf4a3b8-80ff-4305-9433-5fb85e0c6d8d",
     "cook_name": "ZAHA Food Factory ",
     "cook_image_url": "",
@@ -107784,8 +107784,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSHQX2Xdp7ky03NpTdzLM8A%2F11fab337-b618-4af0-9019-b77481c68125&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-15T04:03:59.022600+00:00",
-    "category_name": "Puja Sweets"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Shemai & Shahi Tukra"
   },
   {
     "id": "bb3d2103-5aef-4a7e-a625-35c07c1ad054",
@@ -108663,7 +108663,7 @@
     "name": "Sorisha Teler Beef Tehari for 4",
     "bengali_name": "",
     "slug": "sorisha_teler_beef_tehari_for_4",
-    "category_id": "4ebc1eeb-af2a-4b9a-aaa4-106a7846fa7f",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "9ed3f273-9536-191b-4a4d-487ab283f5d2",
     "cook_name": "Shareen Lutfa Nawaz",
     "cook_image_url": "https://cookupsapp.s3.amazonaws.com/media/e1817222-de62-4a2d-aaf4-57cc708f4151.jpg",
@@ -108675,8 +108675,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F2sR6jmGZ2Eu0bNjLhmvvNg%2F0ab89fdb-0072-4cbf-9937-9f4ea93987c9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Ramadan Meal "
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "92e8511d-c806-4dd4-b284-4774a95dddf8",
@@ -108723,7 +108723,7 @@
     "name": "Sorshe Teler Chicken Tehari for 4 (Double Chicken)",
     "bengali_name": "",
     "slug": "sorshe_teler_chicken_tehari_for_4_double_chicken_",
-    "category_id": "4ebc1eeb-af2a-4b9a-aaa4-106a7846fa7f",
+    "category_id": "c0712860-3233-4676-8a67-b9454dab0398",
     "cook_id": "90a525fc-14cc-d225-5f28-e4eccff25125",
     "cook_name": "Milia Zaman",
     "cook_image_url": "",
@@ -108735,8 +108735,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FcXNynhkqIkWfr36oFnxbtA%2F0a53c159-5dcd-45ae-99ea-411f02293523&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Ramadan Meal "
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Eid Signature Dishes"
   },
   {
     "id": "b5ba0ef4-f0cc-46ed-a6f7-ed7a4cdc6485",
@@ -109044,7 +109044,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F5rodUBmvA0m2doZ0ZAnX3A%2Fd781aa65-04c6-4aa6-ad9c-2a471a36ed84&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -109632,7 +109632,7 @@
     "name": "Sweet Yogurt- মিষ্টি দই 1kg",
     "bengali_name": "",
     "slug": "sweet_yogurt_ম_ষ্ট_দই_1kg",
-    "category_id": "355707ac-b42e-4b3c-b7ef-a2c7376053fa",
+    "category_id": "638de263-ad81-b0d8-92b2-3295a7829a32",
     "cook_id": "a283a0d1-71f9-2d86-fcfa-bfec0d0d539f",
     "cook_name": "Elachi- The art of cooking- by Zeba Rahman",
     "cook_image_url": "",
@@ -109644,8 +109644,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FsYdtcqvvLUWkc5At1QtaHg%2Fc217636a-7a24-4459-a585-590c037c1a18&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Refreshing Dessert"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Doi"
   },
   {
     "id": "8b74c0bd-981f-4feb-be9e-62a649d25c07",
@@ -109992,7 +109992,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FApAfa30IuUWKmVht_nx0NQ%2Fa0c63222-40f1-4a50-8395-0d202962c195&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -110012,7 +110012,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FNiCgOJ7_O0y8P-gX7VCGOA%2F42e5b52d-634e-4026-b0b8-fb7786f6e6cc&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express"
   },
   {
@@ -110847,7 +110847,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FyJ5y4fHf70esggYflByn5w%2Fe1c2e1bb-ca8c-4474-9406-d171996a7bc4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Biryani "
   },
   {
@@ -111271,7 +111271,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fr6KgjWY8RGkwAi1BR6UFSw%2F7c0b49d6-a1e6-4b7c-98ce-9e626af5a5c6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -111600,7 +111600,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FOWBkfxTukPyjCqlBtothTA%2Fd09585d9-9a72-40a8-a49e-1a9fb99f8b21&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -111896,7 +111896,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/0c052114-3fd7-4dfd-8bbf-143b7018022d.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/5f3be93a-09e5-40ab-b1f1-2e4b8f22f819.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -111996,7 +111996,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fd7sRb8zsFESD6AanxszBmg%2F10c6a94a-bab7-4d13-92c7-8abcb796373a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -112408,7 +112408,7 @@
     "name": "Whole Morog Musallam",
     "bengali_name": "",
     "slug": "whole_morog_musallam",
-    "category_id": "5d066280-d83c-4373-b6b8-9b92756240d7",
+    "category_id": "9b924d59-e83a-4e02-8e0a-2af490388064",
     "cook_id": "90a525fc-14cc-d225-5f28-e4eccff25125",
     "cook_name": "Milia Zaman",
     "cook_image_url": "",
@@ -112420,8 +112420,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FgT46zZ-vg0ilLU4gNcn-3Q%2F1d43e274-8770-4fed-b5f3-0d6721c77c7e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Exceptional Chicken"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Signature Main Courses"
   },
   {
     "id": "49d1c5a0-c72b-4c0b-85a7-587097eb734e",
@@ -113239,7 +113239,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzwUB7jEZ2UujN83eBilzJQ%2F2317c255-97d5-4d4f-9324-e3ad089156be&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -113321,7 +113321,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fu_B-fKF9dkWK1MZBjl6HBw%2Fdd9e97c1-9234-4bdd-b411-43d49f4f4e97&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -114032,7 +114032,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/a3ac697a-61b1-4198-9c15-86b509317852.jpeg",
       "https://cookupsapp.s3.amazonaws.com/media/37f36d06-a235-490b-ab2c-144baf17fc95.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -114557,7 +114557,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F1_f0HA5GC0qk5EqSgJ3gog%2Fd20f6abd-432e-4a63-a3a0-d8b3d9e7ecb4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -114659,7 +114659,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FCMeUNG0p0U6x_BBKqYFXmQ%2F58af7c2c-afba-4ed9-8053-3efaf2610bd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -116386,7 +116386,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FMrhT_klsekSoCiNqI7Zg0g%2F5bd25862-3652-4e43-8156-f6bc2285990f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -117210,7 +117210,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FxyZ_ve7a4EazbK9PoXZszQ%2F59b02ace-1a4f-4246-ac19-0e8af352985f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -117230,7 +117230,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FP8_8vGGJT02sUdd_ZvX4-g%2Fa1ba84bc-e7dd-48e0-b57e-5a648370cce9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -117290,7 +117290,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTa8FaEIWq0y9JUtK67_kjQ%2Fe5796dba-59f8-42db-bb4a-5425e667b6bf&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -117510,7 +117510,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FLJBr_DAnEUK-ag70-NtI7w%2F71bf2152-93d6-456f-945e-cb4f4b38156b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -117767,7 +117767,7 @@
     "name": "পিঠা প্লাটার (৪ জনের জন্য)",
     "bengali_name": "",
     "slug": "প_ঠ_প্ল_ট_র_৪_জন_র_জন্য_",
-    "category_id": "757f6917-0717-49a4-b9c9-9535bbc1d25e",
+    "category_id": "18ef1d61-5064-4ac2-96e5-2d9c6707f32c",
     "cook_id": "d4908257-8b90-4a20-b7ef-d78265043104",
     "cook_name": "শখের হেঁসেল ঘর ",
     "cook_image_url": "",
@@ -117779,8 +117779,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FAImkc_aom0Cn9CNBVlUoCw%2Fc70a97b2-4657-4f04-931b-43274cc62b9a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T00:07:14.278064+00:00",
-    "category_name": "Pitha Surprises"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Pithas Dala & Combo"
   },
   {
     "id": "206104fc-edc7-4c0e-8928-3505ea2b0497",
@@ -117799,7 +117799,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_ARhIMftDkyJKDUF6isElw%2Fed7889b4-1e47-4d43-b41c-8a6900d490a5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -117819,7 +117819,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F5y0DJPeZL062mQDlgDZzgA%2F0ed1a672-d1a2-4ed1-9bf3-c15f874d8ed3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -119040,7 +119040,7 @@
     "name": "বীফ হাড়ি কাবাব ও পরোটা প্লাটার",
     "bengali_name": "",
     "slug": "ব_ফ_হ_ড়_ক_ব_ব_ও_পর_ট_প্ল_ট_র",
-    "category_id": "5a572ce5-79d2-4acb-85e3-62236c1307c4",
+    "category_id": "9b924d59-e83a-4e02-8e0a-2af490388064",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -119052,8 +119052,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F4w2Uy0-mD0KLIkVkDqQtCw%2Fab50e413-0afd-4b6d-87a0-e12c5734f542&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Kebab-e-Cookups"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Signature Main Courses"
   },
   {
     "id": "fa271aba-b2d9-4986-9334-7d0d6f20f3fa",
@@ -119092,7 +119092,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fb7uKAbn9tUOxSQR021gvVg%2Fb34d9b59-87a2-408a-988b-1e9bd63c26b4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Chattogram Challengers"
   },
   {
@@ -119112,7 +119112,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F6TQIdh1_EUK0u4lzdKlj9Q%2F49eb9dbc-6a34-4f88-93a8-fcf467d6952b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -119214,7 +119214,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FC7RYmyNV1UmBuOGY4gjUQA%2F0d37b68e-f8c3-4db8-854f-2169ef5ceff8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -119534,7 +119534,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FFYc1IKOgV0q_5UYOejtipA%2Fff673b39-6d07-4841-8d47-fe46697b0856&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -119634,7 +119634,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEXMyJSJ7ZoVt64sUzo3awQ%2F35b3928c-708f-4371-957a-c0af4898c7e3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -120285,7 +120285,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGfC8Fcsd0UunTMfbiQxfCA%2Fc2363606-c37d-4e53-b96c-d9047d67613d&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -120305,7 +120305,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FRhfBEn0I-U697ZyswcmIOw%2Fafdfec88-335c-476b-9758-72bed2a2f54a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -120325,7 +120325,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FD1B66EGWBU64tL_P5AkDDA%2Fb2d8e2a3-a0f6-48ad-bc8b-45eff70b1b3f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -120833,7 +120833,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FiDLrzyNxokSmZV2mo5fnEQ%2Fe63c38f1-027f-48f5-85ae-360cd1f8697e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -120933,7 +120933,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FmlkmJZ8kZEyUJmJBD8TX4Q%2F028e8287-1cb2-4358-a8ce-3b572a746fbd&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -121013,7 +121013,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fof70oIxNCU-BFqE4-VEBRw%2F3babce1f-0a60-45cc-a651-f558cd1f95be&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Eid Signature Dishes"
   },
   {
@@ -121645,7 +121645,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/d8e63de0-8826-4b69-a402-f13a51aa539d.jpeg"
     ],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -122419,7 +122419,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Ff1Snxilw6kOKEvsX3MENQQ%2F34077503-e443-4f64-9d0b-2ee9ec88ff1e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -122573,7 +122573,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrhdMjLA8O0aL8f11Kq7O2w%2F66bc1ed1-c5e5-4857-8a6b-5e9b761edf06&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -122903,7 +122903,7 @@
     "all_images": [
       "https://cookupsapp.s3.amazonaws.com/media/25e10698-1f47-4542-a27f-661f8fecbaeb.jpeg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -122963,7 +122963,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FLVbLpIXwOEqMUKnHcygBlg%2F3828597c-707a-4180-a2f6-8012f6e3e342&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -122983,7 +122983,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F8G4z-u5UskGmAHDhgrBW9g%2F4517f97c-e58a-416a-969c-2f47d7a13b48&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -123047,7 +123047,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FdgqBfv378kOGrfMVR2-d3g%2F271a9369-ff3a-490e-92da-0c3316a24315&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -123416,7 +123416,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSCvtM60Xh0WgbX8msEmU4Q%2F502bfe83-9bef-425f-89d9-4a6b25434fcb&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Beef  Rezala"
   },
   {
@@ -123756,7 +123756,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FODbWde9xo0WrhXVKA5PtoA%2F987b553d-6403-40f5-8ee3-993f0c90e03b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -123920,7 +123920,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FotNKwtrKXE2PP-Wkq7c1bg%2F9aadaf1e-19ca-4eab-97d2-f463be1716b4&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -123940,7 +123940,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FehkmTiNqskiXhYVaxKDmKg%2F0fa39c2c-c01c-4fa0-b13e-290e336fc890&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -123960,7 +123960,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FXIKRWGPiSEOoXveyaFACTg%2Fd8ead97d-c96e-4f28-b554-9f048ee2db6c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Duck Special"
   },
   {
@@ -124400,7 +124400,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJisuZQiuG0aSeZOAZXMCyQ%2Fb61a2c81-5193-416a-a9dc-b97ea9156df3&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -124483,7 +124483,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIVxh5yhLUkSwEyPmbngRpA%2F85fb9ce3-9a94-4025-a6eb-73f3a8ddb58f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -124689,7 +124689,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FRBCJJeY1wUu5rVoAHMQXkQ%2F87f41f7f-e843-47ef-a750-71257196a3ed&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -125969,7 +125969,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F--tpdCW4tkup4R76hUUgiQ%2Ffd65b092-db84-4264-9dcf-9738ccd42365&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -126249,7 +126249,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FoCspVIo0C0SguieKP26AxQ%2Fa6f69272-9249-440a-9412-2e6e155fedd8&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -127382,7 +127382,7 @@
     "name": "১০ পিস বুটের ডালের হালুয়া / বরফি",
     "bengali_name": "",
     "slug": "১০_প_স_বুট_র_ড_ল_র_হ_লুয়_বরফ_",
-    "category_id": "c9e06cb1-ef45-4f7f-a44e-6339c54dd5f2",
+    "category_id": "6ef42dcd-4bf6-41d0-bbe2-eca1a946c1ac",
     "cook_id": "42355764-6b62-e857-f9c3-0787adb34314",
     "cook_name": "Jahanara Islam",
     "cook_image_url": "",
@@ -127394,8 +127394,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FTmZVVjX4lU-Mdu0GOsZbCg%2F25c186d9-26dc-4ef4-aec9-78a914c74974&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-13T23:07:30.751222+00:00",
-    "category_name": "Halwa Platter"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Booter Halwas"
   },
   {
     "id": "3e84ea78-1fb4-4392-8942-f575ddec5c1c",
@@ -127414,7 +127414,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FeOqEPrQfkkOJQvV13excHA%2F1eaf28ea-d460-4ce1-a660-cbd1b2be842b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -127994,7 +127994,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FmYr8XPXiIE2Ou2LK33Q1Tw%2Ffd77e228-7abb-4f1a-a37d-047645099406&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -128674,7 +128674,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FaRSiJMhE4ECPY6H96yW3UQ%2F905abeec-b49f-4be0-b470-f056575d3cc9&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -128834,7 +128834,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fe_lcM9X8BEG-XM1MKGJvKg%2F0f82cefd-4f24-4607-8add-eaebb82c7c68&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -129596,7 +129596,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fg5tl6stQ80uMS5NdXWBtrg%2F26d52337-aeb9-46d8-8ada-cb6d37eaae33&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -129616,7 +129616,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSjkCPS7O_EeILuzGfQOmVQ%2Fb342491f-9e64-4978-8a28-31d9ae3572f2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -132450,7 +132450,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJwuKrDAk2EmzR3ada8z7lg%2Fd7b8b762-b0c5-44f5-aa56-6ee7b269aff5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Baked & Paturi"
   },
   {
@@ -132890,7 +132890,7 @@
     "previous_price": 520.0,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FM_PnjDqF506k68l_O6qBQA%2Ff1c2293d-31d9-47e6-8fdd-95396cb5e432&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -133330,7 +133330,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FDLo8k6sSIkOr_NuYnB6vyA%2Fecb6eeb8-56f2-4ccb-87a2-0ea2885a9c65&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -133570,7 +133570,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FyUV6XgdQmE6wnKbH2exoFQ%2Ff3e5bd84-dc7f-4943-80f1-230d3c20c9e2&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -134310,7 +134310,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FyakOgA6pgECoHBafXsShkA%2Fd6b316fd-ceb7-4577-b0e5-9ec81cb02bd6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -134778,7 +134778,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FAptA68zU00aGcVxakngUNA%2Fcffcb593-3423-4cd8-a7ac-e8a279ee77c0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Honey"
   },
   {
@@ -134798,7 +134798,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FrPEGHsKvk0eo_vqBDXXk1w%2Fea641b33-eef8-4bd2-a6cb-0d770ce47e2f&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -135434,7 +135434,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FGAQ1L2WyAE-G-xJq6FvZRQ%2F62d115f0-758d-4753-858a-c005b01eea7c&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -135454,7 +135454,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FnFe6wDiO80qJA-2hJVwDEg%2Ffc606ee1-4160-4ca0-88b6-e752dbb9bc07&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Express Dessert"
   },
   {
@@ -136165,7 +136165,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FfFxgEPQkMUuswf82SPQTVQ%2F12ffe040-9845-4ab5-b760-3de1852ff120&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -136445,7 +136445,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F_bqioZWhIUK-TDjdBTECxA%2F3687ed5d-3887-4dbc-8a90-677f6abe4d92&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -136645,7 +136645,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fq_do51tOEEGryxTjX1j9vg%2F9bc09c3c-d146-43e3-8fa2-0734ef874475&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -136665,7 +136665,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FzOKbtrQHzEenKSn7afR-9w%2Fe5f46923-cb73-46c3-acbf-38645414a0f6&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -136872,7 +136872,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fv-WfvjO5lEi7A_MoXq4HoA%2Fb42f8be5-9298-45ef-bcfa-ec03a21c2b46&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -137072,7 +137072,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEbs1HzXUzESGXoWFPsb3ug%2F4871fbf0-b786-40e8-971e-75fa430cb3fc&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Others Groceries"
   },
   {
@@ -137177,7 +137177,7 @@
       "https://cookupsapp.s3.amazonaws.com/media/3a6fa8fe-7717-4398-bd75-e633129db3c4.jpg",
       "https://cookupsapp.s3.amazonaws.com/media/16c572a3-b0c8-420d-ac38-b3f07082b181.jpg"
     ],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Doi"
   },
   {
@@ -137417,7 +137417,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FkkHSjzFqekWVzdtevVDFCA%2F130788dc-5d28-47e6-91f5-153f7d36de2b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -137437,7 +137437,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FJla_0BGsNkmpM3rzHUvU1A%2F60d5cdab-ad8d-48c3-a04b-bbd590e79a4b&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -137457,7 +137457,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FSYQB8brC1kKeDsiAGAEW_g%2F90d2cc3e-dba1-4ca4-bcc2-0a52db1aea49&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -137477,7 +137477,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FVEBg_FdeJ0K70EGyiboteA%2F8c8c383f-4e1a-4d4b-8a6c-c8dec333ccc7&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -137497,7 +137497,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FXD_Hq22BMUaE-h3f9S0Yig%2F70ac06c8-9b18-4479-9ea2-12c9ddd7135a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Booter Halwas"
   },
   {
@@ -138477,7 +138477,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F-MtG6B8X6UGOVB5wREDrTQ%2Fda019d26-723a-4190-be06-924423d9b4ed&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -138879,7 +138879,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FUvVpeypEvEWxF3ca3EeSxA%2F1ebb115c-722c-46fd-aa4e-be30e4bcea1e&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
@@ -139099,7 +139099,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FEuUdgAZLWkiy6cCpulk9GQ%2F752b3095-f3a5-48c8-9552-70ec954d70f1&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -139279,7 +139279,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIkt6QhshSUukFXKVjiYeNA%2Fa3a65f45-9a59-4356-870b-cc9bcc4fca85&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-10T03:45:07.609302+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Donuts/Pizza/Cheese"
   },
   {
@@ -139910,7 +139910,7 @@
     "name": "৬০০ গ্রাম ইটালিয়ান স্পাগেডি পাস্তা",
     "bengali_name": "",
     "slug": "৬০০_গ্র_ম_ইট_ল_য়_ন_স্প_গ_ড_প_স্ত_",
-    "category_id": "900980e2-5217-45b1-1bf8-4e0a547ce4be",
+    "category_id": "c5c8c9c7-bba7-44ea-9d11-b62318f3aaff",
     "cook_id": "4c5f2d2a-aade-44d0-8193-da49e0f307c7",
     "cook_name": "Food Tailor Bd",
     "cook_image_url": "",
@@ -139922,8 +139922,8 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FpJy1vIovhEWuQIAP9kpb2g%2Fd1c6357c-d016-4684-8a51-c632dbd3316a&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-17T01:32:09.969183+00:00",
-    "category_name": "Tiffin"
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
+    "category_name": "Express"
   },
   {
     "id": "d76d5eee-a2fa-4ffa-a10e-310132e5f5d0",
@@ -140222,7 +140222,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FS5n1-b0Qw06CJHd7Hu2wUw%2F5f58b04e-9492-49a6-9346-0d5962acdd34&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -140422,7 +140422,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2F-8LYMyCUA0iJ2RoslGHc0g%2F29bb7f6d-e3b1-455d-836c-78344cf8bba0&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-08T16:08:42.516789+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Jar & Tub Cakes"
   },
   {
@@ -140744,7 +140744,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FIoe9H02vqkeE_wtbWO4lNQ%2F430bcf1c-601c-471c-b1c7-04f9e1c06a70&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Pithas Dala & Combo"
   },
   {
@@ -140764,7 +140764,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2Fluz-uYE3pEWwGQqpG2ZndA%2Ff3747f32-29bb-4655-b40d-6946ca798f87&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-16T03:09:45.931756+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Aloo & Dim Chops"
   },
   {
@@ -141004,7 +141004,7 @@
     "previous_price": null,
     "image_url": "https://chaldn.com/_mpimage?src=https%3A%2F%2Fapi.cookups.app%2Fapi%2Fv1%2Fecosystem%2FCookups%2Fsubject%2FDish%2Fblob%2FhtF85K8cuUm9-ACRhMDD9g%2F8d8b9463-4451-4b2c-a37d-861ff0c35ff5&w=400&q=low",
     "all_images": [],
-    "updated_at": "2026-11-11T02:16:09.746889+00:00",
+    "updated_at": "2026-11-17T23:41:18.337468+00:00",
     "category_name": "Shemai & Shahi Tukra"
   },
   {
