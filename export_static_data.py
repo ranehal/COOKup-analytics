@@ -3,6 +3,8 @@ import sqlite3
 import os
 import sys
 
+from price_rules import summarise_rows
+
 sys.stdout.reconfigure(encoding='utf-8')
 
 DB_NAME = 'cookups.db'
@@ -68,10 +70,13 @@ def export_data():
         ORDER BY d.name ASC
     """)
     dish_rows = cursor.fetchall()
+    summary = summarise_rows(tuple(r) for r in conn.execute(
+        "SELECT dish_id, date_str, price FROM price_history ORDER BY dish_id, date_str, timestamp"))
     dishes_data = []
     for r in dish_rows:
         d = dict(r)
         d['all_images'] = json.loads(d['all_images']) if d.get('all_images') else []
+        d.update(summary.get(d['id'], {}))
         dishes_data.append(d)
 
     with open(os.path.join(OUTPUT_DIR, 'dishes.json'), 'w', encoding='utf-8') as f:

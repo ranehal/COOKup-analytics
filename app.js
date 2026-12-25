@@ -418,7 +418,8 @@ async function openPriceModal(dishId) {
       const lowest_price = Math.min(...prices);
       const highest_price = Math.max(...prices);
       const avg_price = Math.round((prices.reduce((a, b) => a + b, 0) / prices.length) * 100) / 100;
-      const is_lowest_ever = d.current_price <= lowest_price;
+      // A price that never changed equals its own minimum; that is not a low
+      const is_lowest_ever = highest_price >= lowest_price * 1.03 && highest_price - lowest_price >= 1 && d.current_price <= lowest_price * 1.005;
 
       populateModalUI(d, { lowest_price, highest_price, avg_price, is_lowest_ever, history_count: history.length }, history);
       return;

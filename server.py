@@ -1,3 +1,4 @@
+from price_rules import is_low
 import http.server
 import socketserver
 import json
@@ -189,7 +190,7 @@ class CookupsRequestHandler(http.server.SimpleHTTPRequestHandler):
                 lowest_price = min(prices)
                 highest_price = max(prices)
                 avg_price = round(sum(prices) / len(prices), 2)
-                is_lowest_ever = dish['current_price'] <= lowest_price
+                is_lowest_ever = is_low(dish['current_price'], lowest_price, max(prices))
 
                 res_data = {
                     "dish": dish,
