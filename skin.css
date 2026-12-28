@@ -1,0 +1,24 @@
+/* COOKup: home cooks, enamel tiffin. White enamel, a chipped cobalt rim, tomato red for what you pay. */
+:root,body.dark-theme{--bg-main:#eaf0f6;--bg-card:#fff;--bg-card-hover:#fff;--bg-sidebar:#fff;--bg-nav:#173f9e;--bg-inset:#f1f5fa;--bg-raised:#e3ebf5;--border-color:#173f9e2e;--border-strong:#173f9e6b;--border-glow:#173f9e;--text-primary:#0f1d3d;--text-secondary:#3d4c6d;--text-muted:#55637f;--primary-accent:#173f9e;--accent-text:#173f9e;--primary-gradient:#173f9e;--accent-soft:#173f9e17;--ring:#173f9e80;--accent-green:#0a7a4b;--accent-amber:#8f5a00;--accent-red:#d5321f;--accent-pink:#d5321f;--skel:#0f1d3d12;--skel-hi:#0f1d3d22;--shadow-sm:none;--shadow-lg:0 22px 50px -20px #0f1d3d80;--shadow-glow:none;--radius-sm:10px;--radius-md:16px;--radius-lg:22px;background:var(--bg-main);color:var(--text-primary)}
+body,button,input,select{font-family:"Figtree",system-ui,sans-serif}
+.brand-title,.brand-title .highlight,.active-category-banner h2,.price-block,.dish-title,.modal-card h2{font-family:"Bagel Fat One",sans-serif;font-weight:400;letter-spacing:0}
+.top-nav{background:#173f9e;border-bottom:0;--text-primary:#fff;--text-secondary:#d7e2fb;--text-muted:#c3d2f5;--bg-inset:#12337f;--border-color:#ffffff2e;--accent-green:#a8f0c8;--accent-text:#ffe08a;color:#fff}
+.brand-title{font-size:1.6rem;color:#fff}.brand-title .highlight{background:none;-webkit-text-fill-color:#ffd0c4;color:#ffd0c4}
+.logo-icon{background:#fff;color:#173f9e;border-radius:50%;box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 5px #173f9e}
+.stat-badge{background:none;border:0;border-left:1px solid #ffffff40;border-radius:0}
+.glow-btn,.btn-primary{background:#d5321f;color:#fff;border-radius:999px;box-shadow:none}
+.cat-item{border-radius:999px}.cat-item.active{background:#173f9e;color:#fff}.cat-item.active .cat-count{color:#fff;background:#ffffff2b}
+.active-category-banner h2{font-size:clamp(1.8rem,3vw,2.8rem);line-height:1}
+/* each dish is an enamel plate: white, a cobalt rim, round picture well */
+.dish-card{background:#fff;border:0;border-radius:26px;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 6px #173f9e;padding:14px;transition:transform .2s cubic-bezier(.16,1,.3,1)}
+.card-img-wrapper{border-radius:18px;overflow:hidden;background:#e3ebf5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' fill='none' stroke='%23173f9e' stroke-width='3'%3E%3Ccircle cx='100' cy='60' r='38' fill='%23fff'/%3E%3Ccircle cx='100' cy='60' r='26' stroke-opacity='.35'/%3E%3Cpath d='M48 34v18m-7-18v12q0 7 7 7t7-7V34m-7 19v33M152 86V34q-10 6-10 22h10' stroke-linecap='round'/%3E%3C/svg%3E") center/auto 86% no-repeat}
+.dish-cat-name{color:#173f9e;background:none}.dish-title{font-size:1.15rem;line-height:1.2;color:#0f1d3d}
+.price-block,.price-block *{color:#d5321f;font-size:1.5rem;line-height:1}
+@media(hover:hover){.dish-card:hover{transform:translateY(-4px) rotate(-.4deg)}}
+god-kit{--ink:#fff;--ink2:#f1f5fa;--ink3:#e3ebf5;--paper:#0f1d3d;--paper2:#3d4c6d;--paper3:#55637f;--rule:#c5d1ea;--taka:#173f9e;--chili:#c62a18;--haldi:#8f5a00}
+/* phones: the 281 categories become one swipe row, so dishes are on the first screen */
+@media(max-width:900px){.workspace{display:block}.sidebar{position:static;width:auto;height:auto;max-height:none;border:0;padding:10px 12px 4px}.sidebar-header,.sidebar-search{display:none}.category-tree{display:flex;flex-direction:row;gap:8px;overflow-x:auto;overflow-y:hidden;height:auto;max-height:none;padding:4px 0 8px;scrollbar-width:none}.cat-item{flex:none;white-space:nowrap;background:#fff;min-height:40px;margin:0}.header-stats{display:none}.top-nav{gap:10px}.brand-subtitle{display:none}}
+/* the price panel sits on enamel white like everything else */
+.modal-card{background:#fff!important;color:#14224f;border:3px solid #1b3fa0}.modal-card h2,#modal-dish-name{color:#14224f!important;background:none!important;-webkit-text-fill-color:currentColor!important}
+.modal-card .meta-item,.modal-card .m-title,.modal-card .bengali-text,.modal-card p{color:#46547f!important}.modal-card .metric-card{background:#eaf0fa!important;border:0!important}.modal-card .m-value{color:#1b3fa0!important}#modal-price-lowest{color:#0b6b3a!important}#modal-price-highest{color:#b3261e!important}#modal-dish-category{background:#1b3fa0!important;color:#fff!important}.modal-close-btn{background:#1b3fa0!important;color:#fff!important}.rating-block,.rating-block *{color:#7a5600!important}
+#modal-lowest-badge{background:#0b6b3a!important;color:#fff!important}
