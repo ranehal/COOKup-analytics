@@ -141,6 +141,7 @@ function setupEventListeners() {
   });
 
   // Trigger Scraper
+  if (!/^(localhost|127\.)/.test(location.hostname)) elements.btnTriggerScrape.style.display = 'none'; // needs server.py
   elements.btnTriggerScrape.addEventListener('click', triggerRealtimeScrape);
 
   // Close Modal
@@ -231,6 +232,8 @@ function selectCategory(id, name) {
   loadDishes();
 }
 
+document.addEventListener('godkit:pictures', () => { if (staticDishes) loadDishes(); });
+
 // Fetch & Render Dishes Grid
 async function loadDishes() {
   elements.dishesGrid.innerHTML = `<div class="loading-skeleton">Loading items...</div>`;
@@ -243,6 +246,7 @@ async function loadDishes() {
       }
 
       let filtered = staticDishes.filter(d => {
+        if (window.GodKit && GodKit.hidden(d.image_url)) return false;
         if (state.currentCategory && d.category_id !== state.currentCategory) {
           const isSub = state.categories.some(c => c.id === d.category_id && c.parent_ids && c.parent_ids.includes(state.currentCategory));
           if (!isSub) return false;
@@ -272,6 +276,7 @@ async function loadDishes() {
         filtered.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
       }
 
+      state.viewIds = filtered.map(d => d.id); // the arrows in the graph follow this order
       const total = filtered.length;
       state.totalPages = Math.ceil(total / state.limit) || 1;
       const start = (state.page - 1) * state.limit;
@@ -341,11 +346,11 @@ function renderDishesGrid(dishes) {
     const hasDrop = dish.previous_price && dish.current_price < dish.previous_price;
     const dropPct = hasDrop ? Math.round(((dish.previous_price - dish.current_price) / dish.previous_price) * 100) : 0;
     const defaultImg = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80';
-    const imgSrc = dish.image_url || defaultImg;
+    const imgSrc = dish.image_url || (window.GodKit ? GodKit.tile(dish.name) : defaultImg);
 
     card.innerHTML = `
       <div class="card-img-wrapper">
-        <img src="${imgSrc}" alt="${dish.name}" loading="lazy" onerror="this.onerror=null;this.src='${defaultImg}';" />
+        <img src="${imgSrc}" alt="${dish.name}" loading="lazy" />
         ${hasDrop ? `<span class="price-drop-badge">↓ ${dropPct}% OFF</span>` : ''}
       </div>
       <div class="card-body">
@@ -403,6 +408,7 @@ function populateModalUI(d, stats, history) {
 
 // Price History Modal (CamelCamelCamel & SteamDB Style)
 async function openPriceModal(dishId) {
+  if (isStaticMode && window.GodKit) return GodKit.open(dishId, state.viewIds);
   elements.priceModal.classList.remove('hidden');
 
   if (isStaticMode) {
